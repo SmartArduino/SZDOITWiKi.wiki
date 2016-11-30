@@ -1,17 +1,17 @@
-# Hardware
+# General
 * [[General tips|Hardware---General-tips]]  
   
-## Modules
-* [[Right eyebrow|Modules---Right-eyebrow]]  
-* [[Left eyebrow|Modules---Left-eyebrow]]  
-* [[Mouth|Modules---Mouth]]  
+## ESP8266
+* [[ESP8266 Development Board|ESP8266---NodeMCU]]  
+* [[ESP32|ESP8266---ESP32]]  
+* [[miniNodeMCU|ESP8266---miniNodeMCU]]  
 * [[Right eye|Modules---Right-eye]]  
 * [[Left eye|Modules---Left-eye]]  
 
-## Assembling Ono
-* [[Assembling the frame|Ono---Assembling-the-frame]]  
-* [[Wiring|Ono---Wiring-the-frame]]  
-* [[Electronics|Ono---Connecting-the-electronics]]  
+## Comparable with Arduino
+* [[WiFi Shield|Arduino---WiFi Shield]]  
+* [[ESPduino|Arduino---ESPduino]]  
+* [[2-way&16-way motor&servo shield|Arduino---2-way&16-way motor&servo shield]]  
 * [[Skinning|Ono---Attaching-the-foam-and-skin]]  
 
 # Electronics
