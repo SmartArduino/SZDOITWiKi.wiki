@@ -12,4 +12,4 @@ The following tools are required, use apt-get to install them.
 
 We utilize VirtualBox (VB) with Ubuntu installed as build environment. If your OS is Linux, you can also setup the build environment according the following steps:
 
-1. Download and install [VirtualBox-5.0.16-105871-Win](https://www.virtualbox.org/"VirtualBox-5.0.16-105871-Win") (You'd better install the latest version, since I found that the older version such as 4.x cannot install the VB Guest Additions)
+1. Download and install [VirtualBox-5.0.16-105871-Win](https://www.virtualbox.org/) (You'd better install the latest version, since I found that the older version such as 4.x cannot install the VB Guest Additions)
