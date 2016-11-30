@@ -10,3 +10,31 @@ To add your own module is easy. Just follow the steps below:
 // The last parameter is a init function, which will be called when module initialize. Usually, you can set it for       
 NULL. LUANODE_MODULE(MY_MODULE, "my_module", my_module_map, NULL);
 ```
+
+* How to add methods to your module? Add your methods as well as their name to the key-value map mentioned above.
+```c
+// The module function map
+// In this example, we have two custom methods for my_module. The two methods are my_module_start and my_module_stop,
+// and their corresponding name is start and stop respectively.
+static const LUA_REG_TYPE my_module_map[] = {
+    { LSTRKEY( "start" ), LFUNCVAL( my_module_start ) },
+    { LSTRKEY( "stop" ), LFUNCVAL( my_module_stop ) },
+    { LNILKEY, LNILVAL }
+};
+```
+The implementation of your method:
+```c
+void my_module_start(void) {
+    printf("My module start\n");
+}
+
+void my_module_stop(void) {
+    printf("My module stop\n");
+}
+The methods only output test message.
+
+After adding your module, you can invoke them in Lua like this:
+
+my_module.start();
+my_module.stop();
+```
