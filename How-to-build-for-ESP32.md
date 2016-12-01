@@ -60,4 +60,38 @@ Build App:
 * Assign memory > 1G and hard disk > 12G for the virtual machine
 * Setup the build environment as that on Windows:)
 
-HOW TO BUILD (For ESP8266):
+[[HOW TO BUILD (For ESP8266):]]
+
+*Requirements:*
+
+The required tools are the same as those list in the section How To Build for ESP8266. But the firmware for ESP32 utilize different toolchain.
+
+## Windows:
+
+Follow the Step 1~3 list in How To Build for ESP32.
+
+* Create a new directory for toolchain by executing the commond: sudo mkdir /opt/esp-open-sdk. Download the latest toolchain:
+
+* git clone --recursive https://github.com/pfalcon/esp-open-sdk.git /opt/esp-open-sdk
+Install the toolchain (If you are not in the toolchain directory now, change directory first cd /opt/Espressif/): 'make STANDALONE=y'
+
+* Setup PATH variable: export PATH=/opt/esp-open-sdk/xtensa-lx106-elf/bin:$PATH
+```c
+Note: You have to export PATH again if you restart the shell. If you don't want to reqeat this step, you 
+can place the toolchain directory to the .bashrc file.
+```
+If you prefer IDE, such as Eclipse, you can also build the firmware with Eclipse. To setup Eclipse, follow the steps list below:
+
+1. Download and install the [Unofficial Development Kit for Espressif ESP8266](http://programs74.ru/udkew-en.html)
+2. Download and install the Java Runtime x86 (jre-7uXX-windows-i586.exe)(http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+3. Download and install [Eclipse Mars x86 to develop in C++ (eclipse-cpp-mars-R-win32.zip)](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/R/eclipse-cpp-mars-R-win32.zip). Unpack the archive to the root of drive C.
+
+```c
+Note: You should place the Eclipse under the path C:, since the install-mingw-package.bat   
+run in step 5 will search the path. If install-mingw-package.bat run failed, it may   
+probably you didn't place Eclipse in C:
+```
+4. Download and install [MinGW](https://sourceforge.net/projects/mingw/files/Installer/). Run the downloader mingw-get-setup.exe, the installation process to select without GUI, ie uncheck "... also install support for the graphical user interface".
+5. Run from the file install-mingw-package.bat. He will establish the basic modules for MinGW, installation should proceed without error.
+6. Start the Eclipse Luna from the directory c:\eclipse\eclipse.exe
+7. In Eclipse, select File -> Import -> General -> Existing Project into Workspace, in the line Select root directory, select the directory C:\Espressif\examples and import work projects. Further, the right to select the Make Target project, such as hello-world and run the target All the assembly, while in the console window should display the progress of the build. To select the target firmware flash.
