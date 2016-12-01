@@ -26,8 +26,8 @@ esp_init_data_default.bin -- > 0x7c000
 
 For ESP32:
 
-blank.bin --> 0xfe000
-boot.bin --> 0x00000
-drom0.bin --> 0x04000
-irom0_flash.bin --> 0x40000
+* blank.bin --> 0xfe000
+* boot.bin --> 0x00000
+* drom0.bin --> 0x04000
+* irom0_flash.bin --> 0x40000
 Note: The baudrate to flash for Esp32 must be 230400, while the default baudrate for Esp8266 is 115200, this can be changed.
