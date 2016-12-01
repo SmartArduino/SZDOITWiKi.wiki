@@ -60,7 +60,7 @@ Build App:
 * Assign memory > 1G and hard disk > 12G for the virtual machine
 * Setup the build environment as that on Windows:)
 
-[[HOW TO BUILD (For ESP8266):]]
+# HOW TO BUILD (For ESP8266):
 
 *Requirements:*
 
@@ -83,7 +83,7 @@ can place the toolchain directory to the .bashrc file.
 If you prefer IDE, such as Eclipse, you can also build the firmware with Eclipse. To setup Eclipse, follow the steps list below:
 
 * 1. Download and install the [Unofficial Development Kit for Espressif ESP8266](http://programs74.ru/udkew-en.html)
-* 2. Download and install the Java Runtime x86 (jre-7uXX-windows-i586.exe)(http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* 2. Download and install the Java Runtime x86 [jre-7uXX-windows-i586.exe](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * 3. Download and install [Eclipse Mars x86 to develop in C++ (eclipse-cpp-mars-R-win32.zip)](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/R/eclipse-cpp-mars-R-win32.zip). Unpack the archive to the root of drive C.
 
 ```c
