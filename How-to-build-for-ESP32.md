@@ -34,6 +34,7 @@ cd crosstool-NG
 ```
 * 5. After installing the toolchain, export the bin path by the following commond, then you can build your source on your machine!
 Note: if your machine is not enough memory, the error such as Build failed in step: 'installing pass-2 core C compiler' may occur. The following screenshot shows the error:
+
 ![](https://camo.githubusercontent.com/f6c826a3b4201fe5c6595a479035f9d4957c77c0/687474703a2f2f7777322e73696e61696d672e636e2f6d773639302f3939396261626533677731663269713537796136396a323068713039616a77332e6a7067)
 * 6. After installing the toolchain, export the bin path by the following commond, then you can build your source on your machine!
 ```c
@@ -48,14 +49,15 @@ Build App:
 * Modify the gen_misc.sh, setup the following three variables: SDK_PATH, BIN_PATH, and APP_NAME. SDK_PATH is the path of LuaNode_Esp32; BIN_PATH is the path of LuaNode_Bin; APP is the path of the application that you want to build. The apps you can build is in the apps folder.
 * Start to build by input ./gen_misc.sh in your shell.
 
-# Linux:
+### Linux:
 
 * System requiement: RAM>1G; Hard Disk>10G
 * Setup the build environment as that on Windows:)
 
-# Mac OS:
+### Mac OS:
 
 * Download and install VirtualBox for Mac
 * Assign memory > 1G and hard disk > 12G for the virtual machine
 * Setup the build environment as that on Windows:)
 
+HOW TO BUILD (For ESP8266):
