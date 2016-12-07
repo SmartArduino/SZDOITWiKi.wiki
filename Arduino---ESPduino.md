@@ -14,8 +14,8 @@ By using the ESP8266 WiFi Chip and MCU, ESPduino can work with the support of Wi
 ### How to Use
 
 This section is just for the installation and use the Arduino IDE, and download the code into the ESPduino development board. Especially, for convenience, we have already improved the ESPduino since Sep. 30, 2016, and now you DO NOT need to press any button, when you download the code. Note that, the old version must press the button when download the code.
-* [[Download the software]]
-* [[Test Arduino IDE]]
+* [[Building the Arduino IDE]]
+* [[FAQ]]
 * [[In Summary]]
 
 ### Applications \& Examples
