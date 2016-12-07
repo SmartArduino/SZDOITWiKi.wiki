@@ -19,4 +19,5 @@ This section is just for the installation and use the Arduino IDE, and download 
 * [[In Summary]]
 
 ### Applications \& Examples
+* [[Schematics]]
 * [[Remote control WiFi Video Tank/Car]]
