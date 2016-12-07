@@ -1,23 +1,22 @@
 ### General
 * **Introduction**
 
-ESP32 is already integrated antenna and RF balun, power amplifier, low-noise amplifiers, filters, and power management module. The entire solution takes up the least amount of printed circuit board area.This board is used with 2.4 GHz dual-mode Wi-Fi and Bluetooth chips by TSMC 40nm low power technology, power and RF properties best, which is safe, reliable, and scalable to a variety of applications. Now, it can be gotten from DOIT company from the link: http://www.smartarduino.com/view.php?id=95103. The ESP32 module is originally from ESPressif, as shown in the following Figure. 
-![ESP32](http://www.smartarduino.com/upfiles/card/20161130/14804899076873.jpg)
+ESPduino is developed by Doit company based on the ESP8266 ESP-13, which can be compatible with Arduino UNO R3 developmen board; i.e., ESPduino=WiFi+Arduino UNO R3.
+By using the ESP8266 WiFi Chip and MCU, ESPduino can work with the support of WiFi. Compared to the traditional Arduino UNO development baord, users don't have to buy another WiFi development board when developing some WiFi applications. Now, This ESPduino can be gotten by [the link](http://www.smartarduino.com/view.php?id=94894) from [SmartArduino](www.smartarduino.com). ESPduino is shaped by the following Figure.
+
+![](http://www.smartarduino.com/upfiles/card/20151215/14501423481194.jpg) 
 
 * **Features**
 
-  * High performance-price ratio;
-  * Small volume,easily embeded to other products;
-  * Strong function with support LWIP protocol,Freertos;
-  * Suppporting three modes: AP, STA, and AP+STA;
-  * Supporting Lua program, easily to develop.
-
+  * Compared with Arduino UNO R3;
+  * With WiFi;
+ 
 ### How to Use
-* [[Crash dumps]]
-* [[How to add your own module]]
-* [[How to build for ESP32]]
-* [[How to debug]]
-* [[How to flash firmware]]
-* [[Programming with Lua]]
-* [[FAQ]]
-* [[Some useful links]]
+
+This section is just for the installation and use the Arduino IDE, and download the code into the ESPduino development board. Especially, for convenience, we have already improved the ESPduino, and now you DO NOT need to press any button, when you download the code.
+* [[Download the software]]
+* [[Test Arduino IDE]]
+* [[In Summary]]
+
+### Applications \& Examples
+* [[Remote control WiFi Video Tank/Car]]
