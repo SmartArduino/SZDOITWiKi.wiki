@@ -18,5 +18,5 @@ Web setting, can make users set the route by using this board, users just set th
 
 Main products: WiFiMCU
 
-In this stage, we design and develop a Lua Node SDK, which 
+In this stage, we design and develop a Lua Node SDK, which can make the users develop 
 
