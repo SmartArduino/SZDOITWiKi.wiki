@@ -5,7 +5,8 @@ http://en.doit.am/espduino.php, or
 https://github.com/esp8266/Arduino/
 
 and install it.
-(2) Install the CH340 chip driver by the following choice.
+
+(2) Install the CH340 chip driver by the following choices.
 
 #### Widowns \& MAC
 http://bbs.smartarduino.com/showthread.php?tid=2038
@@ -21,7 +22,7 @@ Then, you will see the setting information.
 
 ![](http://www.smartarduino.com/upfiles/card/20161207/14810819024044.jpg)
 
-Note that, if you get the new version ESPduino (order it after Sep. 30, 2016), please further confirm whether the "Reset Method" is "ESPduino-V2" (which is also the default setting); if you get the old version (order it before Sep. 30, 2016), please choose the "Reset Method" is "ESPduino-V1".
+Note that, if you get the **new version** ESPduino (order it after Sep. 30, 2016), please further confirm whether the "Reset Method" is "ESPduino-V2" (which is also the default setting); if you get the **old version** (order it before Sep. 30, 2016), please choose the "Reset Method" is "ESPduino-V1".
 
 (4) Test the Arduino IDE
 
