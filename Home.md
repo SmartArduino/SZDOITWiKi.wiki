@@ -1,3 +1,22 @@
 Hi, everyone, welcome to the SZDOITWiKi wiki! 
 
-This wiki is originated from Doctors of [Intelligence \& Technology (DOIT) Limited Comany](www.doit.am), which was founded on April 28, 2015. Our four members are from [University of Chinese Academy of Sciences](http://www.cas.cn/). Till now, we have designed and developed many products on WiFi modules, development boards, IoT, WiFi probers, and Robotics. Certainly, these products can be found at [our online shop](www.smartarduino.com).
+This wiki is originated from Doctors of [Intelligence \& Technology (DOIT) Limited Comany](www.doit.am), which was founded on April 28, 2015. Our four members are from [University of Chinese Academy of Sciences](http://english.cas.cn/). Till now, we have designed and developed many products on WiFi modules, development boards, IoT, WiFi probers, and Robotics. Certainly, these products can be found at [our online shop](www.smartarduino.com). Till now, our company ([DOIT](www.doit.am)) publish many different products by the following different duration.
+
+#### April-May 2015
+
+Main products: NodeMCU and motor shield for the RC toys.
+
+I remember that, when we publish the first product ESP8266 development board (NodeMCU), it is very popular till now by all the lovers in the world. But where can it use directly? Therefore, we design a motor shield for the NodeMCU. This can make the wide creative makers able to use this set board to develop a RC toys, like tank/car chassis.
+
+#### June 2015
+
+Main products: NodeMCU-- web setting
+
+Web setting, can make users set the route by using this board, users just set the router information by web page. It is very convenient.
+
+#### July-August 2015
+
+Main products: WiFiMCU
+
+In this stage, we design and develop a Lua Node SDK, which 
+
