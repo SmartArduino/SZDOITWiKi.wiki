@@ -40,4 +40,25 @@ When users get the NodeMCU development board, they want to upload the sensed dat
 
 #### Jan., 2016
 
-Main products: 
+Main products: LuaNode for ESP32
+
+ESP32 has the WiFi and Bluetooth at the same time. It is a new concept. So, to promise the quantity and process, ESPressif company send freely us 2 samples to investigate. Therefore, we start a ESP32 project on Kickstarter, although it is not successful.
+
+#### Feb., 2016
+
+Main products: Arduino WiFi shield for UNO R3
+
+As we all know, Arduino is very popular in the world, but the WiFi shield is very expensive. Thus, we develop a WiFi shield for UNO R3, together with web server configuration. This is the first WiFi shield for UNO R3 based on ESP8266. Moreover, many Arduino lovers can use the Yun function by using this WiFi shield.
+
+#### Mar., 2016
+
+Main products: MiniNodeMCU
+
+Because of the popularance of NodeMCU, we develop a type of smaller NodeMCU--MiniNodeMCU. What's more, our WiFi prober is designed from the miniNodeMCU.
+
+#### April, 2016
+
+Main products: ESPduino
+
+Compatible with Arduino, ESPduino also can develop and compile many Arduino applications, but it has WiFi naturally. So, many Arduino lovers can develop fastly many IoT applications based such ESPduino board.
+
