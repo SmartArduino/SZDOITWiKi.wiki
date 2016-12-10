@@ -1,6 +1,6 @@
 Hi, everyone, welcome to the SZDOITWiKi wiki! 
 
-This wiki is originated from DOIT [Doctors of Intelligence \& Technology Limited Comany](www.doit.am), which was founded on April 28, 2015. Our four members are from [University of Chinese Academy of Sciences](http://english.cas.cn/). Till now, we have designed and developed many products on WiFi modules, development boards, IoT, WiFi probers, and Robotics. Certainly, these products can be found at [our online shop](www.smartarduino.com). Till now, our company ([DOIT](www.doit.am)) publish many different products by the following different duration.
+This wiki is originated from DOIT [Doctors of Intelligence \& Technology Limited Comany] (www.doit.am), which was founded on April 28, 2015. Our four members are from [University of Chinese Academy of Sciences](http://english.cas.cn/). Till now, we have designed and developed many products on WiFi modules, development boards, IoT, WiFi probers, and Robotics. Certainly, these products can be found at [our online shop](www.smartarduino.com). Till now, our company ([DOIT](www.doit.am)) publish many different products by the following different duration.
 
 #### April-May 2015
 
@@ -61,4 +61,16 @@ Because of the popularance of NodeMCU, we develop a type of smaller NodeMCU--Min
 Main products: ESPduino
 
 Compatible with Arduino, ESPduino also can develop and compile many Arduino applications, but it has WiFi naturally. So, many Arduino lovers can develop fastly many IoT applications based such ESPduino board.
+
+#### May, 2016
+
+Main products: WiFi prober
+
+* WiFi prober has a wide applications. For exmaple, 
+* The security can monitor a stranger entering into a residence by scaning its phone MAC;
+* The residence can open the door when entering into his/her living area;
+* The company can use it for the attence;
+* The superviser can use it to monitor whether his/her students is in/out the laboratory；
+* and so on.
+
 
