@@ -22,7 +22,22 @@ In this stage, we design and develop a Lua Node SDK, which can make the users de
 
 #### Sep.- Oct., 2015
 
-Main productrs: robotic platrom
+Main productrs: robotic platroms
 
 To let the NodeMCU be able to exihibit its performance, we design a metal module to generate mass a T sery robot tank car chassises, such as T100, T200, T300, TD200,TD300,TP100,TP200,TP300. All these tank car chassis can be controlled by Android/iOS APP with the free code (only for Android). Moreover, we also develop the corresponding video RC tank.
 
+#### Nov., 2015
+
+Main products: WiFi sniffer based on openWRT
+
+WiFi sniffer is developed mainly to probe the phone MAC addresses nearby the WiFi signal source. Some one uses it to monitor the phone around people. Especially, this function is deeply studied agin in 2016, and already extends many other applications.
+
+#### Dec., 2015
+
+Main products: a cloud platform based on IoT
+
+When users get the NodeMCU development board, they want to upload the sensed data to the internet. In the requirments, the IoT platform (http://cloud.doit.am/) is developed for many uses to upload the sensed data freely, and do some other IoT applications.
+
+#### Jan., 2016
+
+Main products: 
