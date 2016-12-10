@@ -66,7 +66,7 @@ Compatible with Arduino, ESPduino also can develop and compile many Arduino appl
 
 Main products: WiFi prober
 
-* WiFi prober has a wide applications. For exmaple, 
+WiFi prober has a wide applications. For exmaple, 
 * The security can monitor a stranger entering into a residence by scaning its phone MAC;
 * The residence can open the door when entering into his/her living area;
 * The company can use it for the attence;
