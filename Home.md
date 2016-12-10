@@ -70,7 +70,11 @@ Main products: WiFi prober
 * The security can monitor a stranger entering into a residence by scaning its phone MAC;
 * The residence can open the door when entering into his/her living area;
 * The company can use it for the attence;
-* The superviser can use it to monitor whether his/her students is in/out the laboratory；
+* The superviser in the university can use it to monitor whether his/her students is in/out the laboratory；
 * and so on.
 
+#### June, 2016
 
+Main products: a laser navigation car
+
+We start a laser navigation car for a project, which mainly realize lazer navigation and image recognization to seize a colorful ball by the color.
