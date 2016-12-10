@@ -18,5 +18,11 @@ Web setting, can make users set the route by using this board, users just set th
 
 Main products: WiFiMCU
 
-In this stage, we design and develop a Lua Node SDK, which can make the users develop 
+In this stage, we design and develop a Lua Node SDK, which can make the users develop many different applications based on Lua.
+
+#### Sep.- Oct., 2015
+
+Main productrs: robotic platrom
+
+To let the NodeMCU be able to exihibit its performance, we design a metal module to generate mass a T sery robot tank car chass, such as T100, T200, T300, TD200,TD300,TP100,TP200,TP300. All these tank car chassis can be controlled by Android/iOS APP with the free code (only for Android). Moreover, we also develop the corresponding video RC tank.
 
