@@ -1,4 +1,4 @@
-(1) Download the software in the link:
+(1) Download the compatible-Arduino software in the link:
  
 http://en.doit.am/espduino.php, or
  
