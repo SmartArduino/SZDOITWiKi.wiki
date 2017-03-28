@@ -2,9 +2,9 @@
 * [[General History|Development History]]  
 
 ## WiFi Module
-* [[ESP-E|ESP8266---ESP-E]] 
 * [[ESP-F|ESP8266---ESP-F]]  
 * [[ESP-S|ESP8266---ESP-S]]
+* [[ESP-E|ESP8266---ESP-E]] 
 * [[ESP-M1|ESP8285---ESP-M1]]
 * [[ESP-M2|ESP8285---ESP-M2]]
 * [[ESP-1|ESP8285---ESP-1]]
