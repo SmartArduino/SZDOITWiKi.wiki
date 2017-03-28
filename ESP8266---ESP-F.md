@@ -6,4 +6,4 @@ The ESP-F module supports the standard IEEE802.11 b/g/n/e/i protocol and the com
 
 If you want to know more about ESP-F, please visit and click [this link](https://github.com/SmartArduino/ESP/blob/master/UserManualForESP-F_doitV1.pdf), which can be downloadable.
 
-Now, this board can be ordered at many online shops, like [Aliexpress](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20170328030405&SearchText=ESP-F), [our official site] (http://www.smartarduino.com/view.php?id=95106) and banggood.
+Now, this board can be ordered at many online shops, like [Aliexpress](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20170328030405&SearchText=ESP-F), [SmartArduino](http://www.smartarduino.com/view.php?id=95106) and banggood.
