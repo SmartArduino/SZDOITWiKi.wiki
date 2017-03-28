@@ -1,5 +1,5 @@
-# General
-* [[General tips|Hardware---General-tips]]  
+# Introduction
+* [[General History|Development History]]  
 
 ## WiFi Module
 * [[ESP-E|ESP8266---ESP-E]] 
@@ -34,7 +34,3 @@
 * [[Gripper/Claw|Robotics-Gripper/Claw]]
 * [[Robot Arm|Robotics-Robot Arm]]    
 * Visual Programming blocks
-
-# Modules
-* [[Sensor|Modules-Sensor]]
-* [[Communication|Modules-Communication]]   
