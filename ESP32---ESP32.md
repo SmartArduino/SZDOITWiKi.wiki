@@ -1,4 +1,4 @@
-The datasheet for ESP32 module can be download for [this link]().
+The datasheet for ESP32 module can be download for [this link](https://github.com/SmartArduino/ESP/blob/master/esp32_datasheet_en.pdf).
 
 ![https://gd2.alicdn.com/imgextra/i1/116050204/TB2sBOujEhnpuFjSZFpXXcpuXXa_!!116050204.jpg](https://gd2.alicdn.com/imgextra/i1/116050204/TB2sBOujEhnpuFjSZFpXXcpuXXa_!!116050204.jpg)
 
