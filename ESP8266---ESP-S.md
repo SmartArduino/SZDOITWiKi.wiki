@@ -4,4 +4,6 @@ The WiFi module ESP-S is manufactured by using a high-performance chip ESP8266EX
 The ESP-S module supports the standard IEEE802.11 b/g/n/e/i protocol and the complete TCP/IP protocol stack. User can use it to add the WiFi function for the installed devices, and also can be viewed as a independent network controller.  Anyway, ESP-S module provides many probabilities with the best price.
 ![https://img.alicdn.com/imgextra/i2/116050204/TB2OEmIencCL1FjSZFPXXXZgpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i2/116050204/TB2OEmIencCL1FjSZFPXXXZgpXa_!!116050204.jpg)
 
+The manual for ESP-S can be downloaded from [this link](https://github.com/SmartArduino/ESP/blob/master/UserManualForESP-S_doitV1.pdf) .
+
 Now, this module can be ordered at [Aliexpress](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20170328032206&origin=y&SearchText=esp-s), [SmartArduino](http://www.smartarduino.com/view.php?id=95107), and many other online shops.
