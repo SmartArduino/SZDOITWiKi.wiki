@@ -12,3 +12,5 @@ The WiFi module ESP-M is manufactured by using a high-performance chip ESP8285. 
 The ESP-M module supports the standard IEEE802.11 b/g/n/e/i protocol and the complete TCP/IP protocol stack. User can use it to add the  WiFi function for the installed devices, and also can be viewed as a independent network controller.  Anyway, ESP-M module provides many probabilities with the best price.
 
 The user manual can be download from [this link](https://github.com/SmartArduino/ESP/blob/master/UserManualForESP-M_doitV1.pdf).
+
+Now, this module can be ordered at many online shops, like [Aliexpress](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20170328030405&SearchText=ESP-F), [SmartArduino](http://www.smartarduino.com/view.php?id=95108) and banggood.
