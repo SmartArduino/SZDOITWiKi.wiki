@@ -1,0 +1,6 @@
+The ESP-1 is also based on ESP8285. So, it has the same features as [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1) and [ESP-M2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M2). For example, it can bear a much high temperature to 125℃, small size, and completely comaptible with ESP8266. So the programmed ESP8266 code does not change anything, and can be originally used on ESP8285 modules. The pictures for ESP-1 is shown as the followings.
+![http://www.smartarduino.com/upfiles/card/20170327/14906086072549.jpg](http://www.smartarduino.com/upfiles/card/20170327/14906086072549.jpg)
+
+The manual can be download from [this link](https://github.com/SmartArduino/ESP/blob/master/UserManualForESP-1_doitV1.pdf).
+
+Now, this board can be ordered at many online shops, like [Aliexpress](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20170328030405&SearchText=ESP-F), [SmartArduino](http://www.smartarduino.com/esp8266-esp-1-serial-wireless-wifi-transmission-module_p95117.html) and banggood.
