@@ -1,2 +1,2 @@
 In this section, we just provide the manual for our robot tank car chassis. Please click the following links for the assembling manual. Any problem, please let contact me (skype: yichone, whatsapp: 008618676662425, Email: yichoneyi@163.com).
-[]
+[9V motor with Hall sensor](https://github.com/SmartArduino/ESP/blob/master/GM25-370DataSheet.pdf)
