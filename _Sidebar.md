@@ -29,9 +29,9 @@
 * [[Massa chair]]   
 
 ## Robot Tank Car Chassis
-* [Assembling Chassis](https://github.com/cesarvandevelde/OnoHAT/blob/master/readme.md)  
-* [[Wireless WiFi Tank Car|Robot Tank Car Chassis---Wireless-WiFi-Tank-Car]]  
-* [[Wireless WiFi Video Tank Car|Robot Tank Car Chassis---Wireless-WiFi-Video-Tank-Car]]
+* [Assembling Chassis|Robot--Assembling Chassis]
+* [[Wireless WiFi Tank Car|Robot---Wireless-WiFi-Tank-Car]]  
+* [[Wireless WiFi Video Tank Car|Robot---Wireless-WiFi-Video-Tank-Car]]
 
 # Robotics
 * [OnoSW readme](https://github.com/cesarvandevelde/OnoSW/blob/master/readme.md)  
