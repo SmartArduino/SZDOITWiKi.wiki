@@ -21,4 +21,4 @@ The code disc is listed as follows.
 
 More details, please visit the [motor datasheet](https://github.com/SmartArduino/ESP/blob/master/GM25-370DataSheet.pdf).
 
-One can purchased from our [SmartArduino](http://www.smartarduino.com/view.php?id=94537), or (our AliExpress Shop)[https://www.aliexpress.com/store/product/25mm-9V-DC-Reduced-steering-Gear-Motor-for-Robot-car-tank-chassis-crawler-remote-control-caterpillar/340947_32380048354.html?spm=2114.12010615.0.0.SqyU00]. Any problem, please contact us: yichoneyi@163.com, skype: yichone.
+One can purchased from our [SmartArduino](http://www.smartarduino.com/view.php?id=94537), or [our AliExpress Shop](https://www.aliexpress.com/store/product/25mm-9V-DC-Reduced-steering-Gear-Motor-for-Robot-car-tank-chassis-crawler-remote-control-caterpillar/340947_32380048354.html?spm=2114.12010615.0.0.SqyU00). Any problem, please contact us: yichoneyi@163.com, skype: yichone.
