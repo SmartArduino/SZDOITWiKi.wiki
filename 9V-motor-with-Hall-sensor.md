@@ -1,4 +1,4 @@
-The paramters are listed as follows.
+As for [our many tank car chassis](https://www.aliexpress.com/store/340947/search?SearchText=car+chassis&minPrice=&maxPrice=&filterAllSearch=false&freeShipCountry=), we use this motor to install it. Since the motor has a big power with Hall sensor. The paramters are listed as follows.
 * Name: 25mm gear motor
 * Output speed: 150±10%rpm
 * No_load Current: 200mA (Max)
