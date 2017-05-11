@@ -1,1 +1,1 @@
-Hi, everyone, since the ESP-E is very similiar to [ESP-F](ESP-F) excluding the antenna design, so we will don't temeperarily generate the ESP-E in the near future. Moreover, from the view of performance, ESP-F is better than ESP-E.
+Hi, everyone, since the ESP-E is very similiar to [ESP-F](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F) excluding the antenna design, so we will don't temeperarily generate the ESP-E in the near future. Moreover, from the view of performance, ESP-F is better than ESP-E.
