@@ -1,5 +1,7 @@
 # Introduction
-* [[General History|Development History]]  
+* [Home](https://github.com/SmartArduino/SZDOITWiKi/wiki)
+* [[General History|Development History]]
+* [Get Started]  
 
 ## WiFi Module
 * [[ESP-F|ESP8266---ESP-F]]  
