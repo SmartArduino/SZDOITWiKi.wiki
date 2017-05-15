@@ -12,4 +12,19 @@ Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2ctf8q.hnpuFjSZFpXXcpuXXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2ctf8q.hnpuFjSZFpXXcpuXXa_!!116050204.jpg)
 
 ## We can do
+* WiFi module
+* Development board
+* IoT solutions (from module,board design, App, software, and cloud server)
+* Robotics
+* Visual applications in industrial application
+* Makers eduaction
+
 ![https://img.alicdn.com/imgextra/i3/116050204/TB2z.LfsstnpuFjSZFvXXbcTpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i3/116050204/TB2z.LfsstnpuFjSZFvXXbcTpXa_!!116050204.jpg)
+
+## Contact Us
+* E-mails: yichone@doit.am,yichoneyi@163.com
+* Skype: yichone
+* WhatsApp:+86-18676662425
+* Wechat: 18676662425
+
+## Where are we
