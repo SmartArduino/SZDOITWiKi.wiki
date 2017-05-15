@@ -29,5 +29,9 @@ Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was
 
 ## Where are we
 * Addr.: Unit 401, West Bulding 2, Mingqi Science and Technology Park, Pingshan Road 1, Xili Town, Nanshan Distr., Shenzhen, Guangdong, China, 518052
-* Subway station: **University Town**, and then go out from **C EXIT** ahead about **500 meters**.
+* Subway station: **Line 5** to **University Town**, and then go out from **C EXIT** ahead about **500 meters**.
 ![https://img.alicdn.com/imgextra/i1/116050204/TB2WXi9pwRkpuFjy1zeXXc.6FXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i1/116050204/TB2WXi9pwRkpuFjy1zeXXc.6FXa_!!116050204.jpg)
+
+## Useful Links
+* Our online shop: [SmartArduino](www.smartarduino.com), [AliExpress Shop](https://shenzhendoit.aliexpress.com/store/340947)
+* Our offical site: [www.doit.am](http://doit.am/)
