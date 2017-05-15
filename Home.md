@@ -30,6 +30,7 @@ Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was
 ## Where are we
 * Addr.: Unit 401, West Bulding 2, Mingqi Science and Technology Park, Pingshan Road 1, Xili Town, Nanshan Distr., Shenzhen, Guangdong, China, 518052
 * Subway station: **Line 5** to **University Town**, and then go out from **C EXIT** ahead about **500 meters**.
+* [English version subway](http://www.szmc.net/page/en/index.html)
 ![https://img.alicdn.com/imgextra/i1/116050204/TB2WXi9pwRkpuFjy1zeXXc.6FXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i1/116050204/TB2WXi9pwRkpuFjy1zeXXc.6FXa_!!116050204.jpg)
 
 ## Useful Links
