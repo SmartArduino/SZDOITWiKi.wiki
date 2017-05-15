@@ -7,3 +7,4 @@ Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was
 * OpenSource Hardwares
 * Robotics
 * Provider Solutions for IoT
+* and others
