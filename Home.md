@@ -33,5 +33,5 @@ Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was
 ![https://img.alicdn.com/imgextra/i1/116050204/TB2WXi9pwRkpuFjy1zeXXc.6FXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i1/116050204/TB2WXi9pwRkpuFjy1zeXXc.6FXa_!!116050204.jpg)
 
 ## Useful Links
-* Our online shop: [SmartArduino](www.smartarduino.com), [AliExpress Shop](https://shenzhendoit.aliexpress.com/store/340947)
-* Our offical site: [www.doit.am](http://doit.am/)
+* Our online shop: [SmartArduino](http://www.smartarduino.com/), [AliExpress Shop](https://shenzhendoit.aliexpress.com/store/340947)
+* Our offical site: [www.doit.am](http://en.doit.am/)
