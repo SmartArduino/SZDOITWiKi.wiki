@@ -1,1 +1,1 @@
-Shenzhen Doctors of Intelligence \& Technology Co. Ltd: [wwww.doit.am](http://doit.am/), SZDOIT official online Shop: [www.smartarduino.com](www.smartarduino.com)
+Shenzhen Doctors of Intelligence \& Technology Co. Ltd: [wwww.doit.am](http://doit.am/), SZDOIT official online Shop: [www.smartarduino.com](http://www.smartarduino.com/)
