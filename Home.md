@@ -8,3 +8,5 @@ Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was
 * Robotics
 * Provider Solutions for IoT
 * and others
+
+![https://img.alicdn.com/imgextra/i4/116050204/TB2ctf8q.hnpuFjSZFpXXcpuXXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2ctf8q.hnpuFjSZFpXXcpuXXa_!!116050204.jpg)
