@@ -1,5 +1,5 @@
 ### Introdcution
-In fact, the connection is a connection for 2wd. But it can drive 4 motor.
+In fact, the connection is a connection for 2wd. But it can drive 4 motors.
 
 ### Connection Manual
 * Maunal: [Download](https://github.com/SmartArduino/DoitCar/blob/master/ESPduinoT900_WiFienglish.pdf)
