@@ -1,6 +1,7 @@
 # Introduction
 * [Home](https://github.com/SmartArduino/SZDOITWiKi/wiki)
 * [[General History|Development History]]
+* [[The general firmwares and tools]]
 * [[Get Started]]  
 
 ## WiFi Module
