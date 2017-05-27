@@ -1,3 +1,9 @@
+## [中文版WiKi](https://github.com/SmartArduino/DOITWiKi/wiki)
+
+## [WiKi for English Version](https://github.com/SmartArduino/SZDOITWiKi/wiki)
+
+
+
 Hi, everyone, welcome to [Shenzhen DOIT (Doctors of Intelligence \& Technology) company](http://en.doit.am/). Please read the **right block** for the required documents.
 
 ## Who we are
