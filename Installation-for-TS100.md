@@ -9,7 +9,7 @@ The TS100 has a shock absorption suspention metal tank chassis, which has the fo
 
 Although this manual is for TS100 tank chassis, in fact, it can used for many other TS series tank chassis, like TS300, TS600, TS900, and other shock absorption tank chassises.
 
-### User manual: [Download](https://github.com/SmartArduino/ESP/blob/master/InstallationforTS100%20.pdf) to install the chassis.
+### User manual: [Download](https://github.com/SmartArduino/ESP/blob/master/InstallationforTS100%20.pdf)
 
 ### How to buy: [Buy](http://www.smartarduino.com/view.php?id=95101)
 
