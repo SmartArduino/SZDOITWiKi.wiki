@@ -33,7 +33,7 @@ Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was
 * WhatsApp:+86-18676662425
 * Wechat: 18676662425
 
-## Where are we
+## Where we are
 * Addr.: Unit 401, West Bulding 2, Mingqi Science and Technology Park, Pingshan Road 1, Xili Town, Nanshan Distr., Shenzhen, Guangdong, China, 518052
 * Subway station: **Line 5** to **University Town**, and then go out from **C EXIT** ahead about **500 meters**.
 * [English version subway](http://www.szmc.net/page/en/index.html)
