@@ -9,7 +9,7 @@
 * This shield board can be used as a desperate ESP8266 board, and certainly use the AT command, and our other firmwares;
 * Can be used as a shield board for Arduino UNO.
 
-More details, please visit [our official site](http://www.doit.am), and [oneline shop](http://www.smartarduino.com).
+More details, please visit [our official site](http://www.doit.am), and [online shop](http://www.smartarduino.com).
 
 ### Online shop: [Buy](http://www.smartarduino.com/view.php?id=94660)
 
