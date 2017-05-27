@@ -1,7 +1,9 @@
 ### Introduction
 In this part, we just present the userl manual for the 2wd tank car chassis. In this manual, we show how to set and use this car chassis. 
 
-### Note that, this manual is ONLY suitable for the 2wd tank car chassis, not suitable for the 4wd car chassis (although we present the usage for the 4wd car chassis.). If one must use the 4WD chassis, please visit [[4WD WiFi car chassis]].
+### Note that
+
+This manual is ONLY suitable for the 2wd tank car chassis, not suitable for the 4wd car chassis (although we present the usage for the 4wd car chassis.). If one must use the 4WD chassis, please visit [[4WD WiFi car chassis]].
 
 ### Installation manual: [Download](https://github.com/SmartArduino/ESPboard/blob/master/WiFiSmartCarV2.pdf)
 
