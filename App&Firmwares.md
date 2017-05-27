@@ -1,0 +1,1 @@
+*[Click me](https://github.com/SmartArduino/SZDOITWiKi/wiki/The-general-firmwares-and-tools)
