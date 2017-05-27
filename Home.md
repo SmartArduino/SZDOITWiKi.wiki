@@ -7,7 +7,7 @@
 Hi, everyone, welcome to [Shenzhen DOIT (Doctors of Intelligence \& Technology) company](http://en.doit.am/). Please read the **right block** for the required documents.
 
 ## Who we are
-Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was build up 2014. After several years, our HK company is also formed, and named as HK Doctors of Intelligence \& Technology Co. Ltd. Now, SZDOIT is speciallized in  : 
+Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was build up 2014. After several years, our HK company is also formed, and named as HK Doctors of Intelligence \& Technology Co. Ltd. Now, SZDOIT already has 18 members with about 600 m^2, and is speciallized in  : 
 
 * WiFi module
 * OpenSource Hardwares
