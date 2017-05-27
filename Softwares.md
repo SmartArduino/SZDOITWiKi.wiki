@@ -1,0 +1,1 @@
+please directly move to [[The general firmwares and tools]].
