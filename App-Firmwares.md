@@ -1,1 +1,1 @@
-hh
+Please move to [[The general firmwares and tools]].
