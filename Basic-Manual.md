@@ -22,7 +22,9 @@
 * Provide IO4 to show the WiFi status;
 * Working temperature: -40℃-125℃;
 * Applications: smart home, wireless data connection and transparent transmission, smart car control, wireless serial printer, LED light industrial control etc.
+
+### How to use: [Click me download the datasheet](https://github.com/SmartArduino/ESP/blob/master/TTLWIFI.rar)
+
+### How to Buy: [Click me to buy](http://www.smartarduino.com/view.php?id=95120)
 ![http://www.smartarduino.com/upfiles/card/20170408/14916436727273.jpg](http://www.smartarduino.com/upfiles/card/20170408/14916436727273.jpg)
 
-We can get it from [SmartArduino](http://www.smartarduino.com/view.php?id=95120), or from [our AliExpress official shop](https://www.aliexpress.com/item/DT-06-Wireless-WiFi-Serial-Port-Transparent-Transmission-Module-TTL-to-WiFi-Compatible-with-Bluetooth-HC/32806135024.html?spm=2114.01010208.3.1.yLoulz&ws_ab_test=searchweb0_0,searchweb201602_5_10066_10152_10065_10151_10068_10136_10137_10060_10138_10062_10156_10153_10141_10056_10055_10054_10059_10099_10103_10102_10096_10148_10147_10052_10053_10142_10107_10050_10143_10051_10084_10083_10080_10082_10081_10110_10111_10112_10113_130_10114_10078_10079_10073_10070_10123_10124,searchweb201603_4,afswitch_1,ppcSwitch_5&btsid=f1f7bdfb-4771-4b8c-abee-4b2582c9bf11&algo_expid=3d92b167-4702-4a3a-a438-eee5193ed702-0&algo_pvid=3d92b167-4702-4a3a-a438-eee5193ed702).
-More detainls, please visit this github link to get [the user manual and the related tools](https://github.com/SmartArduino/ESP/blob/master/TTLWIFI.rar).
