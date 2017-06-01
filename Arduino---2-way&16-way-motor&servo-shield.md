@@ -5,7 +5,7 @@ This driver shield can control 2-way DC motor (4.5~18v) and 16-way servo (5-18V)
 16-way servo is controlled by IIC interface on the board.
 The IO interfaces is used as the control interface for Arduino UNO and ESPduino. Thus, just the four ports D6, D7, D11, and D12 ( as for ESPduino, it is D12, D13, D3, D1) is defined as PWMB ( speed for motor B), DIRB (the turn direction for motor B) PWMA(speed for motor A), and DIRA( the turn direction for motor B). The humanized design is used the power switch, which can make one on/off the power conveniently.
 The board can directly be used to control the intelligent robot by Bluetooth (pre-server) and/or WiFi. More details, please visit:
-[Doit official site](http://www.doit.am); [doit online shop](www.smartarduino.com). 
+[Doit official site](http://www.doit.am); [doit online shop](http://www.smartarduino.com/view.php?id=94895). 
 
 ### How to use 
 * [Download the DataSheet](https://github.com/SmartArduino/DoitCar/blob/master/DataSheetforMotorServo.pdf)
