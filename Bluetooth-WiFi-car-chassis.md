@@ -4,7 +4,7 @@ UNODoit Bluetooth/WiFi car chassis, is designed based on the Arduino uno board, 
 ### Bluetooth/WiFi controller kit
 
 * Bluetooth HC-06: 1pcs
-* WiFi module DT-06: 1pcs
+* WiFi module [[DT-06(TTLtoWiFi)]]: 1pcs
 * 2-channel motor&16-channel servo shield board: 1pcs
 * UNO board: 1pcs
 
