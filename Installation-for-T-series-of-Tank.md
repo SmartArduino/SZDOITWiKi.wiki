@@ -4,4 +4,6 @@ This document contains the basic assembly instructions for the T-series tank cha
 
 ### How to Buy: [Buy](http://www.smartarduino.com/view.php?id=94740)
 
+* [T100](http://www.smartarduino.com/dgadmin/product/product_edit.php?id=94741)
+
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2CJ0BXgJkpuFjSszcXXXfsFXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2CJ0BXgJkpuFjSszcXXXfsFXa_!!116050204.jpg)
