@@ -18,13 +18,33 @@ ViVi Robot is a smart WiFi-controled Robot, and developed by [DOIT](www.doit.am)
 ### Quick Start
 * Assemblling Manual: [Click to download](https://github.com/SmartArduino/viviRobot/blob/master/ViVi_Robot_Assembling_EN.pdf)
 * Download and install ViVi Robot App
-#### Android version
+
+1. Android version
 * https://play.google.com/store/apps/details?id=jp.doit.scenography&hl=zh_CN
 * https://www.pgyer.com/qIYq
-#### iOS version
+2.  iOS version
 * https://itunes.apple.com/us/app/vivi-robot/id1255421040?l=zh&ls=1&mt=8
 * Note: Please update your iOS system to the latest version, when using iOS App.
 About the vivi robot, please visit: http://plen.jp/playground/wiki/tutorials/index.html.
 
 ### Connect your phone to Robot’s AP
 The Robot works as AP mode. When ViVi Robot powers up, then wait for about 5 seconds, please connect the WiFi signal named as "ViVi-xxxx", and then open the installed robot App.
+![https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi5.png](https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi5.png)
+
+### Note that, Default password for Robot AP is 123456798xyz.
+
+### Robot Control via App
+After install Robot AP successfully, then please run the App to connect with the robot by clicking the “connect robot” button on App.
+![https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi6.png](https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi6.png)
+
+After the robot is connected successfully, you can go to the controlling/programming page on App to interact with the robot.
+
+### Some Useful tools
+Some useful tools can be downloaded here: https://pan.baidu.com/s/1hsmpobi
+
+### Demonstrate Video
+The following video shows how robot works:
+
+https://youtu.be/Ei7dzrWdOCQ
+
+https://www.youtube.com/watch?v=xlrA9Pon3Uw&t=28s
