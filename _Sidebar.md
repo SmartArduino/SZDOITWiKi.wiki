@@ -40,7 +40,6 @@
 * [[Wireless WiFi Video Tank Car|Robot---Wireless-WiFi-Video-Tank-Car]]
 
 # Robotics
-* [OnoSW readme](https://github.com/cesarvandevelde/OnoSW/blob/master/readme.md)  
 * [[Humanoid|Robotics-Humanoid]]
 * [[Gripper/Claw|Robotics-Gripper/Claw]]
 * [[Robot Arm|Robotics-Robot Arm]]    
