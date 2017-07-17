@@ -42,7 +42,7 @@ After the robot is connected successfully, you can go to the controlling/program
 ### Some Useful tools
 Some useful tools can be downloaded here: https://pan.baidu.com/s/1hsmpobi
 
-### Demonstrate Video
+### Demonstrate Videos
 The following video shows how robot works:
 
 http://v.youku.com/v_show/id_XMjc2OTA5MTk3Mg==.html?spm=a2h0k.8191407.0.0&from=s1.8-1-1.2
@@ -50,3 +50,5 @@ http://v.youku.com/v_show/id_XMjc2OTA5MTk3Mg==.html?spm=a2h0k.8191407.0.0&from=s
 http://v.youku.com/v_show/id_XMjc2OTA5MTY0OA==.html?spm=a2h0k.8191407.0.0&from=s1.8-1-1.2
 
 http://v.youku.com/v_show/id_XMjc2OTA5MDkwOA==.html?spm=a2hzp.8253869.0.0
+
+ClassicVideos: [video1](https://github.com/SmartArduino/viviRobot/blob/master/classicVdieo1.mp4); [video2](https://github.com/SmartArduino/viviRobot/blob/master/classicVideo2.mp4)
