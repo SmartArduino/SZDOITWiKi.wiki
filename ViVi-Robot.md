@@ -31,7 +31,7 @@ About the vivi robot, please visit: http://plen.jp/playground/wiki/tutorials/ind
 The Robot works as AP mode. When ViVi Robot powers up, then wait for about 5 seconds, please connect the WiFi signal named as "ViVi-xxxx", and then open the installed robot App.
 ![https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi5.png](https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi5.png)
 
-### Note that, Default password for Robot AP is 123456798xyz.
+### Note that, Default password for Robot AP is 12345678xyz.
 
 ### Robot Control via App
 After install Robot AP successfully, then please run the App to connect with the robot by clicking the “connect robot” button on App.
