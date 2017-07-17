@@ -45,6 +45,7 @@ Some useful tools can be downloaded here: https://pan.baidu.com/s/1hsmpobi
 ### Demonstrate Video
 The following video shows how robot works:
 
-https://youtu.be/Ei7dzrWdOCQ
+http://v.youku.com/v_show/id_XMjc2OTA5MTk3Mg==.html?spm=a2h0k.8191407.0.0&from=s1.8-1-1.2
 
-https://www.youtube.com/watch?v=xlrA9Pon3Uw&t=28s
+http://v.youku.com/v_show/id_XMjc2OTA5MTY0OA==.html?spm=a2h0k.8191407.0.0&from=s1.8-1-1.2
+http://v.youku.com/v_show/id_XMjc2OTA5MDkwOA==.html?spm=a2hzp.8253869.0.0
