@@ -9,7 +9,7 @@ Hi, everyone, welcome to [Shenzhen DOIT (Doctors of Intelligence \& Technology) 
 ### Where to buy
 
 Online shop: 
-* [doitshop](http://vvdoit.com/)
+* [DOIT shop](http://vvdoit.com/)
 
 * [SmartArduino](http://www.smartarduino.com/)
 
