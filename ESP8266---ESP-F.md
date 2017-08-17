@@ -4,10 +4,8 @@ The WiFi module ESP-F is manufactured by using a high-performance chip ESP8266EX
 The ESP-F module supports the standard IEEE802.11 b/g/n/e/i protocol and the complete TCP/IP protocol stack. User can use it to add the  WiFi function for the installed devices, and also can be viewed as a independent network controller.  Anyway, ESP-F module provides many probabilities with the best price.
 
 ### Note
-We also pass through the three certifications as following:
-* FCC: [View]();
-* CE: [View]();
-* RoHS: [View]().
+We our get the CE/FCC/RoHS certifications, please clike it: [click me](https://github.com/SmartArduino/ESPboard/tree/master/ESPF%20CERTIFICATIONS).
+
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2_LB5h88kpuFjSspeXXc7IpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2_LB5h88kpuFjSspeXXc7IpXa_!!116050204.jpg)
 
 If you want to know more about ESP-F, the user manual can be visited, and please click [this link](https://github.com/SmartArduino/ESP/blob/master/UserManualForESP-F_doitV1.pdf), which can be downloadable.
