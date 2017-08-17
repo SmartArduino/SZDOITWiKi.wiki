@@ -1,7 +1,7 @@
 At most case, ESP-M2 is similar to [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1). So, many usages and applications can be referred to ESP-M1. Just the [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1) has the onboard antenna. And the size is different. ESP-M2 is shown in the following.
 
-### Note
-We our get the CE/FCC/RoHS certifications, please clike it: [click me](https://github.com/SmartArduino/ESPboard/tree/master/ESPM%20CERTIFICATIONS).
+### CE/FCC/RoHS
+We also get the CE/FCC/RoHS certifications, please clike it: [click me](https://github.com/SmartArduino/ESPboard/tree/master/ESPM%20CERTIFICATIONS).
 
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2w1jxh84lpuFjy1zjXXcAKpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2w1jxh84lpuFjy1zjXXcAKpXa_!!116050204.jpg)
 
