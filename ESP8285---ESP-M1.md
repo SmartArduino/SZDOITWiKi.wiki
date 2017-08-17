@@ -6,6 +6,9 @@ Because of the ultra-small size, ESP-M1/ESP-M2 is now very popular for many peop
 * Support long distance with ultra-low power;
 * Support a onboard antenna (For [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1)).
 
+### Note
+We our get the CE/FCC/RoHS certifications, please clike it: [click me](https://github.com/SmartArduino/ESPboard/tree/master/ESPM%20CERTIFICATIONS).
+
 ![https://img.alicdn.com/imgextra/i2/116050204/TB2ARP1jypnpuFjSZFIXXXh2VXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i2/116050204/TB2ARP1jypnpuFjSZFIXXXh2VXa_!!116050204.jpg)
 
 The WiFi module ESP-M is manufactured by using a high-performance chip ESP8285. This small chip is encapsulated an enhanced Tensilica’s L106  diamond series 32-bit kennel CPU with a SRAM. Thus, ESP8285 has the complete function Wi-Fi function; it not only can be applied independently, but can be used as a slaver working with other host CPU. When ESP8285 is applied as a slaver, it can start from the onboard Flash.  The built-in high-speed buffer is not only benefit to improve the system performance, but optimize the store system. In addition, ESP8285 can be used as Wi-Fi adapter by SPI/SDIO or I2C/UART interface, when it is applied to other MCU design.
