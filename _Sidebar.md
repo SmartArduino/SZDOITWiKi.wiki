@@ -21,6 +21,7 @@
 * [[2-way&16-way motor&servo shield|Arduino---2-way&16-way motor&servo shield]]    
 * [[ESP32|ESP8266---ESP32]]
 * [[DT-06(TTLtoWiFi)|ESP8266---TTLtoWiFi]]
+* [[ESPDuino-32|ESP8266---ESPduino-32]]
 
 ## WiFi Prober
 * [[Advertiser|WiFi Prober---Advertiser]]
