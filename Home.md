@@ -36,6 +36,13 @@ Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was
 
 ![https://img.alicdn.com/imgextra/i3/116050204/TB2z.LfsstnpuFjSZFvXXbcTpXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i3/116050204/TB2z.LfsstnpuFjSZFvXXbcTpXa_!!116050204.jpg)
 
+## Join Our Community
+* FaceBook: [Facebook](https://www.facebook.com/DoitCompany/)
+* Twitter: [Twitter](https://twitter.com/VVDOIT)
+* Youtube: [Youtube](https://www.youtube.com/channel/UC_s66ku-UDW9hGYzi8dTKJA)
+* Pinterest: [Pinterest](https://www.pinterest.com/doitcarter/)
+* Instagram: [Instagram](https://www.instagram.com/carterdoit)
+
 ## Contact Us
 * E-mails: yichone@doit.am,yichoneyi@163.com
 * Skype: yichone
