@@ -39,7 +39,7 @@ Our company (Shenzhen Doctors of Intelligence \& Technology Co. Ltd, SZDOIT) was
 ## Join Our Community
 * FaceBook: [Facebook](https://www.facebook.com/DoitCompany/)
 * Twitter: [Twitter](https://twitter.com/VVDOIT)
-* Youtube: [Youtube](https://www.youtube.com/channel/UC_s66ku-UDW9hGYzi8dTKJA)
+* Youtube: [Youtube](https://www.youtube.com/channel/UCkskORL2RTLgd5W0APtRVNA)
 * Pinterest: [Pinterest](https://www.pinterest.com/doitcarter/)
 * Instagram: [Instagram](https://www.instagram.com/carterdoit)
 
