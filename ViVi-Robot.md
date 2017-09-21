@@ -40,7 +40,7 @@ After install Robot AP successfully, then please run the App to connect with the
 After the robot is connected successfully, you can go to the controlling/programming page on App to interact with the robot.
 
 ### Some Useful tools
-Some useful tools can be downloaded here: https://pan.baidu.com/s/1hsmpobi
+Some useful tools can be downloaded here: http://en.doit.am/ViVI.zip
 
 ### Demonstrate Videos
 The following video shows how robot works:
