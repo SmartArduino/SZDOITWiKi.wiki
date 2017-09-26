@@ -7,7 +7,7 @@ The ESP-F module supports the standard IEEE802.11 b/g/n/e/i protocol and the com
 
 ![](https://img.alicdn.com/imgextra/i2/116050204/TB2hb43XoAKL1JjSZFkXXa8cFXa_!!116050204.jpg)
 
-### Data Manual: [Download](https://github.com/SmartArduino/ESP/blob/master/UserManualForESP-F_doitV1.pdf), which can be downloadable.
+### Data Manual: [Download](https://github.com/SmartArduino/ESP/blob/master/UserManualForESP-F_doitV1.pdf).
 
 ### Online shop 
 
