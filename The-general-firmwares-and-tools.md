@@ -4,7 +4,8 @@ The followings are the univeral tools, drivers, and firmwares.
 
 ### Tools
 
-* tcp udp debugger: [download](https://github.com/SmartArduino/ESPboard/blob/master/TCPUDPDbg.rar)
+* TCP UDP Debugger: [Download](https://github.com/SmartArduino/ESPboard/blob/master/TCPUDPDbg.rar)
+* ESP8266/ESP8285/ESP32 flash download tool: [Download](http://www.doit.am/FLASH_DOWNLOAD_TOOLS_V3.4.9.2_eq.zip)
 
 ## Firmwares
 
