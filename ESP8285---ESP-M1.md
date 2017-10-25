@@ -7,7 +7,7 @@ Because of the ultra-small size, ESP-M1/ESP-M2 is now very popular for many peop
 * Support a onboard antenna (For [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1)).
 
 ### CE/FCC/RoHS
-We also get the CE/FCC/RoHS certifications, please clike it: [click me](https://github.com/SmartArduino/ESPboard/tree/master/ESPM%20CERTIFICATIONS).
+We also get the CE/FCC/RoHS certifications, please clike it: [click me](https://github.com/SmartArduino/ESPboard/blob/master/ESPM%20CERTIFICATIONS.rar).
 
 ![https://img.alicdn.com/imgextra/i2/116050204/TB2ARP1jypnpuFjSZFIXXXh2VXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i2/116050204/TB2ARP1jypnpuFjSZFIXXXh2VXa_!!116050204.jpg)
 
