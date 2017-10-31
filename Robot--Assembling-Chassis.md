@@ -3,4 +3,4 @@ In this section, we just provide the manual for our robot tank car chassis. Plea
 * [[Installation for TS100]]
 * [[Installation for T series of Tank]]
 * [[User Manual for 2WD]]
-
+* [[Instructions for MINI T100]]
