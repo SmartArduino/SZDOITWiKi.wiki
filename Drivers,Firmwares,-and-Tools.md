@@ -5,7 +5,7 @@
 ### Firmwares
 
 * DOIT_car firmwares [Click](http://bbs.smartarduino.com/showthread.php?tid=13)
-
+* Serial2WiFi firmwares for ESP8266 [Click](http://bbs.smartarduino.com/showthread.php?tid=11)
 ### Tools
 
 * CP2102 [Download]()
