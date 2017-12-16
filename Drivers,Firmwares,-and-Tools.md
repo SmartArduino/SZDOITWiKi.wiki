@@ -1,6 +1,7 @@
 ### Drivers
 
 * CP2102 [Download]()
+* CH341 (windows/MAC) [Download](http://bbs.smartarduino.com/showthread.php?tid=2038)
 
 ### Firmwares
 
