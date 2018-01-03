@@ -1,5 +1,5 @@
 ### Introduction
-In this part, we just present the userl manual for the 2wd tank car chassis. In this manual, we show how to set and use this car chassis. 
+In this part, we just present the userl manual for the 2wd tank car chassis. In this manual, we show how to set and use this car chassis. The installation for wheel, track and other are similar.
 
 ### Note that
 
