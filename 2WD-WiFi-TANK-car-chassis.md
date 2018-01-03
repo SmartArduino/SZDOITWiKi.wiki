@@ -11,8 +11,9 @@ In this part, we just present the userl manual for the 2wd tank car chassis. In 
 
 This manual is ONLY suitable for the 2wd tank car chassis, not suitable for the 4wd car chassis (although we present the usage for the 4wd car chassis.). If one must use the 4WD chassis, please visit [[4WD WiFi car chassis]].
 
-In fact, there are two modes of wifi controlled car chassis listed as follows.
+### In fact, there are two modes of wifi controlled car chassis listed as follows.
 
-* NodeMCU kit
+* NodeMCU RC kit
 
-* ESPduino kit 
+* ESPduino RC kit
+![ESPduino RC kit](https://img.alicdn.com/imgextra/i1/116050204/TB2.w__smXlpuFjy0FeXXcJbFXa_!!116050204.jpg) 
