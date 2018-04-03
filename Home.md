@@ -4,7 +4,7 @@
 
 
 
-Hi, everyone, welcome to [Shenzhen DOIT (Doctors of Intelligence \& Technology) company](http://en.doit.am/). Please read the **right block** for the required documents.
+Hi, everyone, welcome to [Shenzhen DOIT (Doctors of Intelligence \& Technology) company](http://en.doit.am/). Till now, we have the main products on **WiFi module**, **development board**, **WiFi prober**, ** IoT Solutions**, and **robotics**. More details, please read the **right block** for the required documents.
 
 ### Some videos
 [Watch the videos](http://i.youku.com/i/UMjg3NjY2MDgxMg==/videos?spm=a2hzp.8244740.0.0)
