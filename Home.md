@@ -5,11 +5,11 @@
 
 
 Hi, everyone, welcome to [Shenzhen DOIT (Doctors of Intelligence \& Technology) company](http://en.doit.am/). Till now, we have the main products on 
-* [**WiFi module**](https://github.com/SmartArduino/SZDOITWiKi/wiki/module-Preface), 
-* [**development board**](https://github.com/SmartArduino/SZDOITWiKi/wiki/board-Preface), 
-* [**WiFi prober**](https://github.com/SmartArduino/SZDOITWiKi/wiki/Prober-Preface), 
-* [**IoT Solutions**](), 
-* [**Robot Tank Car Chassis**](https://github.com/SmartArduino/SZDOITWiKi/wiki/Robot-car-Preface)
+* [WiFi module](https://github.com/SmartArduino/SZDOITWiKi/wiki/module-Preface), 
+* [development board](https://github.com/SmartArduino/SZDOITWiKi/wiki/board-Preface), 
+* [WiFi prober](https://github.com/SmartArduino/SZDOITWiKi/wiki/Prober-Preface), 
+* [IoT Solutions](), 
+* [Robot Tank Car Chassis**](https://github.com/SmartArduino/SZDOITWiKi/wiki/Robot-car-Preface)
 * and [**robotics**](https://github.com/SmartArduino/SZDOITWiKi/wiki/Robot-car-Preface). 
 
 More details, please read the **right column** for the required documents.
