@@ -9,6 +9,7 @@ Hi, everyone, welcome to [Shenzhen DOIT (Doctors of Intelligence \& Technology) 
 * [**development board**](https://github.com/SmartArduino/SZDOITWiKi/wiki/board-Preface), 
 * [**WiFi prober**](https://github.com/SmartArduino/SZDOITWiKi/wiki/Prober-Preface), 
 * [**IoT Solutions**](), 
+* [**Robot Tank Car Chassis**](https://github.com/SmartArduino/SZDOITWiKi/wiki/Robot-car-Preface)
 * and [**robotics**](https://github.com/SmartArduino/SZDOITWiKi/wiki/Robot-car-Preface). 
 
 More details, please read the **right column** for the required documents.
