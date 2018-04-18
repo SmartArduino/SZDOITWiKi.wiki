@@ -27,3 +27,7 @@ More details, please visit [our official site](http://www.doit.am), and [online 
 4. After that, you can download the PC TCP software [tcpudpdebugger](https://github.com/SmartArduino/ESPboard/blob/master/TCPUDPDbg.rar); 
 
 Another example is shown in the manual to exhibit the connection to the internet sever, More details, please download the [user manual](https://github.com/SmartArduino/ESPboard/blob/master/WiFiShieldEN.pdf). 
+
+### Note
+* when you download the code to the Arduino, please let the sw1 (1 and 2) as "OFF" state;
+* before you input the IP address, please connect the wifi signal named as “DoitWiFi_Ser2Net” to set the parameters.
