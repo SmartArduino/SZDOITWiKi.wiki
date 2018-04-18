@@ -16,3 +16,14 @@ More details, please visit [our official site](http://www.doit.am), and [online 
 ### User Manual: [Download](https://github.com/SmartArduino/ESPboard/blob/master/WiFiShieldEN.pdf)
 
 ![https://img.alicdn.com/imgextra/i1/116050204/TB2lgnMehRDOuFjSZFzXXcIipXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i1/116050204/TB2lgnMehRDOuFjSZFzXXcIipXa_!!116050204.jpg)
+
+### How to use
+
+1. Insert this shield board into Arduino board, and power it;
+2. Connect the WiFi signal named as “DoitWiFi_Ser2Net”, and input the password=“12345678”.
+![](https://img.alicdn.com/imgextra/i3/116050204/TB2kO0ydVXXXXXsXpXXXXXXXXXX-116050204.jpg)
+3. Input 192.168.4.1 in the pc browser, and you can set the network configuration parameters;
+![](https://img.alicdn.com/imgextra/i4/116050204/TB2ny0CdVXXXXcuXXXXXXXXXXXX-116050204.jpg)
+4. After that, you can download the PC TCP software [tcpudpdebugger](https://github.com/SmartArduino/ESPboard/blob/master/TCPUDPDbg.rar); 
+
+Another example is shown in the manual to exhibit the connection to the internet sever, More details, please download the [user manual](https://github.com/SmartArduino/ESPboard/blob/master/WiFiShieldEN.pdf). 
