@@ -19,6 +19,7 @@ ViVi Robot is a smart WiFi-controled Robot, and developed by [DOIT](www.doit.am)
 * how to built in the firmware: [download pdf](https://github.com/SmartArduino/ESPboard/blob/master/builtinfirmware.pdf)
 * firmware: [download](https://github.com/SmartArduino/ESPboard/blob/master/vivirobotfirmware.zip)
 * Tools for download firmware: [download](https://github.com/SmartArduino/ESPboard/blob/master/ESPFlashDownloadTool.zip)
+* user manual for vivi robot control board: [pdf](https://github.com/SmartArduino/ESPboard/blob/master/vivicontrolboard.pdf)
 
 
 ### Quick Start
