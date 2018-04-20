@@ -17,7 +17,7 @@ ViVi Robot is a smart WiFi-controled Robot, and developed by [DOIT](www.doit.am)
 
 ### Some downloads
 * user manual for vivi robot control board: [pdf](https://github.com/SmartArduino/ESPboard/blob/master/vivicontrolboard.pdf)
-* Assemblling Manual: [Click to download](https://github.com/SmartArduino/viviRobot/blob/master/ViVi_Robot_Assembling_EN.pdf)
+* Manuals for Assemblling and Debugging: [Click to download]()
 
 * Firmwares: 
      * [how to download the firmware](https://github.com/SmartArduino/ESPboard/blob/master/builtinfirmware.pdf);  
@@ -61,3 +61,17 @@ http://v.youku.com/v_show/id_XMjc2OTA5MTY0OA==.html?spm=a2h0k.8191407.0.0&from=s
 http://v.youku.com/v_show/id_XMjc2OTA5MDkwOA==.html?spm=a2hzp.8253869.0.0
 
 ClassicVideos: [video1](https://github.com/SmartArduino/viviRobot/blob/master/classicVdieo1.mp4); [video2](https://github.com/SmartArduino/viviRobot/blob/master/classicVideo2.mp4)
+
+### Reminders
+
+#### During the installation of vivi robot, the installation suggestion has the following two reminders.
+* Coarse debugging
+
+Based on the above installation, we have this coarse debugging. In this step, the key is that the control board must be on power during the whole installation, till the end. It aims to let the servo at the initial state set by the program built-in the control board. So, after installation, the robot would be at the initial state set by the robot.
+
+* subtle debugging
+After the step 1, in order to let the robot finish some operations, we must do some subtle debugging by the following effects.
+    * the two toes of the robot are on one line;
+    * the two heels of the robot are on one line;
+    * two footpads of the robot are on a plane;
+    * the standing posture of the robot should be like a trained soldier, which is vertical and horizontal.
