@@ -38,7 +38,7 @@ After the **Coarse debugging**, in order to let the robot finish some operations
      * [download firmware](https://github.com/SmartArduino/ESPboard/blob/master/vivirobotfirmware.zip); 
      * [Tools for download firmware download](https://github.com/SmartArduino/ESPboard/blob/master/ESPFlashDownloadTool.zip)
 
-* Some useful tools can be downloaded here: http://en.doit.am/ViVI.zip
+* Some useful tools and source code can be downloaded here: http://en.doit.am/ViVI.zip
 
 * Download and install ViVi Robot App
 
