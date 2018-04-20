@@ -19,6 +19,7 @@ This section is just for the installation and use the Arduino IDE, and download 
 * [[Download the software]]
 * [[FAQ for ESPduino]]
 * [[In Summary]]
+* [schematics pdf](https://github.com/SmartArduino/ESPboard/blob/master/espduino_shematic.pdf)
 
 ### Applications \& Examples
 * [[Schematics]]
