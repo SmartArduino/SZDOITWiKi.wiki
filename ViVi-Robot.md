@@ -38,7 +38,7 @@ After the **Coarse debugging**, in order to let the robot finish some operations
      * [download firmware](https://github.com/SmartArduino/ESPboard/blob/master/vivirobotfirmware.zip); 
      * [Tools for download firmware download](https://github.com/SmartArduino/ESPboard/blob/master/ESPFlashDownloadTool.zip)
 
-
+* Some useful tools can be downloaded here: http://en.doit.am/ViVI.zip
 
 * Download and install ViVi Robot App
 
@@ -61,9 +61,6 @@ After install Robot AP successfully, then please run the App to connect with the
 ![https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi6.png](https://github.com/Nicholas3388/ViVi-Robot/raw/master/images/vivi6.png)
 
 After the robot is connected successfully, you can go to the controlling/programming page on App to interact with the robot.
-
-### Some Useful tools
-Some useful tools can be downloaded here: http://en.doit.am/ViVI.zip
 
 ### Demonstrate Videos
 The following video shows how robot works:
