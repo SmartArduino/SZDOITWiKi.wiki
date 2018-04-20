@@ -1,10 +1,10 @@
 ViVi Robot is a smart WiFi-controled Robot, and developed by [DOIT](www.doit.am) China, in Shenzhen.
 
 ### some videos from Youtube
-* [video1](https://www.youtube.com/edit?o=U&video_id=RXrhG4ujQcM);
-* [video2](https://www.youtube.com/edit?o=U&video_id=prMjb_tOzdk);
-* [video3](https://www.youtube.com/edit?o=U&video_id=tuqQg-Ptlf0);
-* [video4](https://www.youtube.com/edit?o=U&video_id=Y7vCnm2yJow);
+* [video1](https://youtu.be/RXrhG4ujQcM);
+* [video2](https://youtu.be/prMjb_tOzdk);
+* [video3](https://youtu.be/tuqQg-Ptlf0);
+* [video4](https://youtu.be/tuqQg-Ptlf0);
 
 ### Reminders
 
