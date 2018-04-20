@@ -31,7 +31,7 @@ After the **Coarse debugging**, in order to let the robot finish some operations
 
 ### Some downloads
 * user manual for vivi robot control board: [pdf](https://github.com/SmartArduino/ESPboard/blob/master/vivicontrolboard.pdf)
-* Manuals for Assemblling and Debugging: [Click to download]()
+* Manuals for Assemblling and Debugging: [Click to download](https://github.com/SmartArduino/ESPboard/blob/master/ManualforViViDebug.pdf)
 
 * Firmwares: 
      * [how to download the firmware](https://github.com/SmartArduino/ESPboard/blob/master/builtinfirmware.pdf);  
