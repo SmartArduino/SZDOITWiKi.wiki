@@ -14,19 +14,19 @@ About wifi control, we have two kinds wifi control kits: NodeMCU and ESPduino.
 
 ![NodeMCU rc kit](https://img.alicdn.com/imgextra/i3/116050204/TB2v2lXa8EOyuJjy0FdXXbzApXa_!!116050204.jpg)
 
-* [FirmWare for NodeMCU rc kit](http://bbs.smartarduino.com/showthread.php?tid=13)
-* [how to connection](https://github.com/SmartArduino/ESPboard/blob/master/WiFiSmartCarV2.pdf)
-* How to Buy: [Buy](http://vvdoit.com/doit-rc-control-kit-for-robot-tank-car-chassis-from-esp8266-nodemcu-development-kit-with-nodemcu-v3-boardmotor-shield-l293d-p1291799.html)
+  * [FirmWare for NodeMCU rc kit](http://bbs.smartarduino.com/showthread.php?tid=13)
+  * [how to connection](https://github.com/SmartArduino/ESPboard/blob/master/WiFiSmartCarV2.pdf)
+  * How to Buy: [Buy](http://vvdoit.com/doit-rc-control-kit-for-robot-tank-car-chassis-from-esp8266-nodemcu-development-kit-with-nodemcu-v3-boardmotor-shield-l293d-p1291799.html)
 
 * ESPduino RC kit
 
 ![ESPduino RC kit](https://img.alicdn.com/imgextra/i1/116050204/TB2.w__smXlpuFjy0FeXXcJbFXa_!!116050204.jpg) 
 
-* [FirmWare for ESPduino RC kit](https://github.com/SmartArduino/ESPboard/blob/master/New_ESPDuinoCar170420.zip)
+  * [FirmWare for ESPduino RC kit](https://github.com/SmartArduino/ESPboard/blob/master/New_ESPDuinoCar170420.zip)
 
-* [how to built in firmware](https://github.com/SmartArduino/SZDOITWiKi/wiki/Arduino---ESPduino)
+  * [how to built in firmware](https://github.com/SmartArduino/SZDOITWiKi/wiki/Arduino---ESPduino)
 
-* [how to buy](http://vvdoit.com/original-doit-wifi-metal-tank-t200-by-androidios-phone-from-espduino-development-kit-with-2-way-motor-16-way-driven-shield-p1292382.html)
+  * [how to buy](http://vvdoit.com/original-doit-wifi-metal-tank-t200-by-androidios-phone-from-espduino-development-kit-with-2-way-motor-16-way-driven-shield-p1292382.html)
 
 ### Note that
 
