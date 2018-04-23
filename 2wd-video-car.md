@@ -14,6 +14,7 @@ For the assembling car chassis, please move to [the assembling manual](https://g
 * [Firmware](https://github.com/SmartArduino/ESPboard/blob/master/videoNodeMCU__car.bin)
 * [how to download the firmware](http://bbs.smartarduino.com/showthread.php?tid=13)
 * [user manual](https://github.com/SmartArduino/ESPboard/blob/master/Manul_for_Video_Car.pdf). The manual is similar, just the connection, can be refer to [this document](https://github.com/SmartArduino/ESPboard/blob/master/WiFiSmartCarV2.pdf).
+* [how to buy](http://vvdoit.com/doit-video-controller-kit-for-robot-arm-tankcar-chassis-remote-control-kit-by-esp8266-nodemcu-with-openwrt-router-camera-rc-toy-p1292102.html)
 
 2. ESPduino RC video kit
 
@@ -22,3 +23,4 @@ For the assembling car chassis, please move to [the assembling manual](https://g
 * [Firmware](https://github.com/SmartArduino/ESPboard/blob/master/New_ESPDuinoCar170420.zip)
 * [user manual](https://github.com/SmartArduino/ESPboard/blob/master/Manul_for_Video_Car.pdf)
 * [how to download the firmware to the board](https://github.com/SmartArduino/SZDOITWiKi/wiki/Arduino---ESPduino)
+* [how to buy](http://vvdoit.com/original-video-controller-kit-for-robot-arm-tankcar-chassis-remote-control-kit-by-espduino-with-openwrt-router-camera-p1292019.html)
