@@ -1,6 +1,22 @@
 ### Introduction
 In this part, we just present the userl manual for the 2wd wifi tank car chassis. The assembling of car, please move to [Assembling Chassis](https://github.com/SmartArduino/SZDOITWiKi/wiki/Robot--Assembling-Chassis).
 
+* app download
+  1. http://en.doit.am/DoitCar_2016_0115.apk
+  2. Source Code: http://en.doit.am/Doit_Car_en_1217.zip
+  3. Google Play Market: https://play.google.com/store/apps/details?id=com.doit.carset
+  4. [iOS](https://itunes.apple.com/us/app/doit-car/id1072418610?l=zh&ls=1&mt=8);
+
+About wifi control, we have two kinds wifi control kits: NodeMCU and ESPduino.
+
+* NodeMCU kit
+![NodeMCU rc kit](https://img.alicdn.com/imgextra/i3/116050204/TB2v2lXa8EOyuJjy0FdXXbzApXa_!!116050204.jpg)
+
+* [FirmWare for NodeMCU rc kit](http://bbs.smartarduino.com/showthread.php?tid=13)
+
+
+
+
 ### Installation manual: [Download](https://github.com/SmartArduino/ESPboard/blob/master/WiFiSmartCarV2.pdf)
 
 ### How to Buy: [Buy](http://www.smartarduino.com/view.php?id=94745)
