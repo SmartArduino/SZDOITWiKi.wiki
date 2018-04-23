@@ -1,6 +1,8 @@
 This document is for the installation for mini T100 tank chassis.
 
-mini T100 Installation: [Download](https://github.com/SmartArduino/ESPboard/blob/master/miniT100Instruction.pdf)
+mini T100 Installation: [Download](https://github.com/SmartArduino/ESPboard/blob/master/miniT100Instruction.pdf),
+
+* [watch video](https://youtu.be/od4h0dyjrQA)
 
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2xrACd5C9MuFjSZFoXXbUzFXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2xrACd5C9MuFjSZFoXXbUzFXa_!!116050204.jpg)
 
