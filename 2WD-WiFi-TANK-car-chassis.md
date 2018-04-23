@@ -16,8 +16,7 @@ About wifi control, we have two kinds wifi control kits: NodeMCU and ESPduino.
 
 * [FirmWare for NodeMCU rc kit](http://bbs.smartarduino.com/showthread.php?tid=13)
 * [how to connection](https://github.com/SmartArduino/ESPboard/blob/master/WiFiSmartCarV2.pdf)
-
-### How to Buy: [Buy](http://vvdoit.com/doit-rc-control-kit-for-robot-tank-car-chassis-from-esp8266-nodemcu-development-kit-with-nodemcu-v3-boardmotor-shield-l293d-p1291799.html)
+* How to Buy: [Buy](http://vvdoit.com/doit-rc-control-kit-for-robot-tank-car-chassis-from-esp8266-nodemcu-development-kit-with-nodemcu-v3-boardmotor-shield-l293d-p1291799.html)
 
 * ESPduino RC kit
 
@@ -32,7 +31,4 @@ About wifi control, we have two kinds wifi control kits: NodeMCU and ESPduino.
 ### Note that
 
 This manual is ONLY suitable for the 2wd tank car chassis, not suitable for the 4wd car chassis (although we present the usage for the 4wd car chassis.). If one must use the 4WD chassis, please visit [[4WD WiFi car chassis]].
-
-### In fact, there are two modes of wifi controlled car chassis listed as follows.
-
 
