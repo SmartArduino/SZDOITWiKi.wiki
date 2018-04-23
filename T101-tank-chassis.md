@@ -1,0 +1,4 @@
+* [pdf download](https://github.com/SmartArduino/XPT/blob/master/SR14_English.pdf)
+* [video](https://youtu.be/vy1ScmWc-P4)
+* [how to buy](https://www.aliexpress.com/item/DOIT-2018-New-Arrival-mini-T101-Smart-Robot-Tank-Chassis-Tracked-Car-Platform-with-33GB-520/32855210609.html?spm=2114.search0104.3.39.5f32dd703U1sL4&ws_ab_test=searchweb0_0,searchweb201602_2_10152_10065_10151_5711320_10344_10068_10130_10324_10342_10547_10325_10343_10546_10340_10341_10548_10698_10545_10697_10696_10084_5722520_10083_10618_10307_5711220_10059_5722620_5722920_308_5722720_5722820_100031_10103_441_10624_10623_10622_10621_10620,searchweb201603_68,ppcSwitch_3&algo_expid=d1bff1c9-b51a-4748-b1ae-f6237c212974-5&algo_pvid=d1bff1c9-b51a-4748-b1ae-f6237c212974&priceBeautifyAB=0)
+![](https://ae01.alicdn.com/kf/HTB1MEq1bx1YBuNjy1zcq6zNcXXaE.jpg)
