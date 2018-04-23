@@ -8,6 +8,9 @@ For the assembling car chassis, please move to [the assembling manual](https://g
 ### RC Video Car Kit
 
 1. NodeMCU RC video kit
+
+* [Firmware](https://github.com/SmartArduino/ESPboard/blob/master/videoNodeMCU__car.bin)
+* [how to download the firmware](http://bbs.smartarduino.com/showthread.php?tid=13)
 * [user manual](https://github.com/SmartArduino/ESPboard/blob/master/Manul_for_Video_Car.pdf). The manual is similar, just the connection, can be refer to [this document](https://github.com/SmartArduino/ESPboard/blob/master/WiFiSmartCarV2.pdf).
 
 2. ESPduino RC video kit
