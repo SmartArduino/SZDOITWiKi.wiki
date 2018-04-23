@@ -17,3 +17,4 @@ For the assembling car chassis, please move to [the assembling manual](https://g
 
 * [Firmware](https://github.com/SmartArduino/ESPboard/blob/master/New_ESPDuinoCar170420.zip)
 * [user manual](https://github.com/SmartArduino/ESPboard/blob/master/Manul_for_Video_Car.pdf)
+* [how to download the firmware to the board](https://github.com/SmartArduino/SZDOITWiKi/wiki/Arduino---ESPduino)
