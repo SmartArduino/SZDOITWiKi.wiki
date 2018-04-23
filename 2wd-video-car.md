@@ -10,3 +10,5 @@ For the assembling car chassis, please move to [the assembling manual](https://g
 1. NodeMCU RC video kit
 
 2. ESPduino RC video kit
+
+* [Firmware](https://github.com/SmartArduino/ESPboard/blob/master/New_ESPDuinoCar170420.zip)
