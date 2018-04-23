@@ -37,7 +37,7 @@ http://www.doit.am; www.smartarduino.com, www.vvdoit.com
 ![](https://ae01.alicdn.com/kf/HTB1J93ESXXXXXcJXpXXq6xXFXXXU.jpg?size=199133&height=800&width=800&hash=0637050b95dfe034a8d3e8d6653d8635)
 
 * with DT-06 wifi board
-![](http://vvdoit.com/doit-wifiblutooth-robotic-controller-kit-servo-motor-driver-board-dt-06-serial-wifi-hc-06-bluetooth-module-for-arduino-p1292058.html)
+![](http://ae01.alicdn.com/kf/HTB1gXJjRFXXXXaWaXXXq6xXFXXXo.jpg?size=207697&height=800&width=800&hash=9817709d7b43d239121290510e99d03c)
 
 ### [how to buy](http://vvdoit.com/original-doit-2-way-motor-16-way-servo-shield-board-compatible-with-arduino-for-mobile-robot-arm-p1292383.html)
 
