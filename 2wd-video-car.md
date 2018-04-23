@@ -3,7 +3,7 @@ For the assembling car chassis, please move to [the assembling manual](https://g
 ### App download
 * Android: https://github.com/SmartArduino/ESPboard/blob/master/MyWifiCar_en.apk
 * source code: https://github.com/SmartArduino/ESPboard/blob/master/Android_Source.zip
-* iOS: https://itunes.apple.com/us/app/doit-video-car/id1068695561?l=zh&ls=1&mt=8
+* iOS: https://itunes.apple.com/us/app/doit-video-car/id1068695561?l=zh&ls=1&mt=8, or search “doitvideocar” on app store.
 
 ### RC Video Car Kit
 
