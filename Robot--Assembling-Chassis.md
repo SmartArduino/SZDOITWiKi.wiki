@@ -14,6 +14,4 @@ Then other problem is very easy. Please click the following links for the assemb
 * [[Instructions for MINI T100]]
 
 * [[video]]
-* [[wheels for robot tank car chassis]]
-* [[track for tank car]]
 * [[some tank models]]
