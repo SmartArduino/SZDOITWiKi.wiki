@@ -1,0 +1,12 @@
+For the assembling car chassis, please move to [the assembling manual](https://github.com/SmartArduino/SZDOITWiKi/wiki/Robot--Assembling-Chassis).
+
+### App download
+* Android: https://github.com/SmartArduino/ESPboard/blob/master/MyWifiCar_en.apk
+* source code: https://github.com/SmartArduino/ESPboard/blob/master/Android_Source.zip
+* iOS: https://itunes.apple.com/us/app/doit-video-car/id1068695561?l=zh&ls=1&mt=8
+
+### RC Video Car Kit
+
+1. NodeMCU kit
+
+2. ESPduino kit
