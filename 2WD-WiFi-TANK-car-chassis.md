@@ -1,5 +1,5 @@
 ### Introduction
-In this part, we just present the userl manual for the 2wd tank car chassis. In this manual, we show how to set and use this car chassis. The installation for wheel, track and other are similar.
+In this part, we just present the userl manual for the 2wd wifi tank car chassis. The assembling of car, please move to [Assembling Chassis](https://github.com/SmartArduino/SZDOITWiKi/wiki/Robot--Assembling-Chassis).
 
 ### Installation manual: [Download](https://github.com/SmartArduino/ESPboard/blob/master/WiFiSmartCarV2.pdf)
 
