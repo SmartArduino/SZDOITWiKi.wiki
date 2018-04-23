@@ -1,4 +1,4 @@
-For the assembling car chassis, please move to [the assembling manual](https://github.com/SmartArduino/SZDOITWiKi/wiki/Robot--Assembling-Chassis).
+For the assembling car chassis, please move to [the assembling manual](https://github.com/SmartArduino/SZDOITWiKi/wiki/Robot--Assembling-Chassis). In the default, we will built in the firmware to the control board. But at some time, we don't built in the firmware, especially for the ESPduino board, so please built in the firmware by the following manual. 
 
 ### App download
 * Android: https://github.com/SmartArduino/ESPboard/blob/master/MyWifiCar_en.apk
