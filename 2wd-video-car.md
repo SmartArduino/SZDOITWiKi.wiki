@@ -7,6 +7,6 @@ For the assembling car chassis, please move to [the assembling manual](https://g
 
 ### RC Video Car Kit
 
-1. NodeMCU kit
+1. NodeMCU RC video kit
 
-2. ESPduino kit
+2. ESPduino RC video kit
