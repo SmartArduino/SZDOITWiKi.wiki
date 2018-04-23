@@ -1,0 +1,1 @@
+This tank chassis is integrated by two T300 tank chassis, so, its installation can be refered to [the installation of T300](https://github.com/SmartArduino/SZDOITWiKi/wiki/T-series-tank-chassis%2C-like-T200%2CT300).
