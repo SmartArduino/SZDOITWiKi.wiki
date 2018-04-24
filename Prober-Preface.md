@@ -1,16 +1,16 @@
-Based on the wifi probe principle, and comined with our software and hardeware, we have already developed and invegisted a series wifi probe products. 基于WiFi探针的原理，结合我司自身软件和硬件的优势，我们研发了一系列探针产品。只要用户手机设置里面的Wi-Fi选项没有关闭（即WiFi功能打开），即可探针用户的某些数据信息，典型的数据有：
-* 设备MAC地址，包括源设备和目的设备；
-* WiFi信号强度；
-* Frame小类；
-* Frame大类；
-* 信道；
-* RSSI信号强度，等等
+Based on the wifi probe principle, and comined with our software and hardeware, we have already developed and invegisted a series wifi probe products. If the user's phone is already open the wifi function (i.e., wifi is open at the setting), then we can get the following data (which are very useful for the data analyse):
+* Deveice MAC address, including the source and destination;
+* WiFi signal strength;
+* Frame small catergory;
+* Frame big catergory;
+* channel
+* RSSI, etc.
 
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg)
 
-### 主要功能
+### Features
 
-* 即便顾客没有连接Wi-Fi，只要手机的Wi-Fi选项没有关闭，Wi-Fi探针就能探测到顾客手机发射出的信号进而能够做客流定位，新老顾客识别，顾客手机品牌识别等数据分析。
+* Even if the 即便顾客没有连接Wi-Fi，只要手机的Wi-Fi选项没有关闭，Wi-Fi探针就能探测到顾客手机发射出的信号进而能够做客流定位，新老顾客识别，顾客手机品牌识别等数据分析。
 * 全频道，所有包全抓取（可探测苹果手机，苹果手机仅在探测阶段MAC随机，其它阶段都是真实MAC）。
 * 即使手机已经连接Wi-Fi也可以探测（一般路由器改装的探针无法做到）。
 * 从Wi-Fi模块设计，固件研发，定位算法，探针的配套PC软件、APP软件所有环节都是本司独立研发，因此可以提供全方位的技术支持和定制需求。
