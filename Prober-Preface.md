@@ -8,6 +8,12 @@ Based on the wifi probe principle, and comined with our software and hardeware, 
 
 ![https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg](https://img.alicdn.com/imgextra/i4/116050204/TB2xpH9rCVmpuFjSZFFXXcZApXa_!!116050204.jpg)
 
+### Specifications
+* Automatically probe the uniqe ID (i.e., MAC address) in the probing scope of users'phone;
+* Automatically recorder the staying time, leaving time, and starting time;
+* Users don't take in any other actions, don't use the app, or connect the wifi network;
+* Can probe pc, phone, and other wifi devices.
+
 ### Features
 
 * Even if the 即便顾客没有连接Wi-Fi，只要手机的Wi-Fi选项没有关闭，Wi-Fi探针就能探测到顾客手机发射出的信号进而能够做客流定位，新老顾客识别，顾客手机品牌识别等数据分析。
