@@ -16,7 +16,7 @@ Based on the wifi probe principle, and comined with our software and hardeware, 
 
 ### Features
 
-* Even if the 即便顾客没有连接Wi-Fi，只要手机的Wi-Fi选项没有关闭，Wi-Fi探针就能探测到顾客手机发射出的信号进而能够做客流定位，新老顾客识别，顾客手机品牌识别等数据分析。
+* Even if the use don't connect the wifi, if the wifi function is open at the phone setting, our wifi probe can probe the phone and get some important information. By using these information, we can do many projects, like user's location, users statistics, and user phone brand statictics, and other analyze.
 * 全频道，所有包全抓取（可探测苹果手机，苹果手机仅在探测阶段MAC随机，其它阶段都是真实MAC）。
 * 即使手机已经连接Wi-Fi也可以探测（一般路由器改装的探针无法做到）。
 * 从Wi-Fi模块设计，固件研发，定位算法，探针的配套PC软件、APP软件所有环节都是本司独立研发，因此可以提供全方位的技术支持和定制需求。
