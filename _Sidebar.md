@@ -27,7 +27,7 @@
 
 ## WiFi Prober
 * [[Preface|Prober-Preface]]
-* [[Advertiser|WiFi Prober---Advertiser]]
+* [[Serial Transmission Probe|WiFi Prober---Serial Transmission Probe]]
 * [[Attendance|WiFi Prober---Attendance]]
 * [[MAC Scanner|WiFi Prober---MAC Scanner]] 
 
