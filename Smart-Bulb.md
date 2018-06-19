@@ -67,20 +67,20 @@ Note:： Under this local control mode, some control functions for the bulb woul
 Before you use this remote control function, you must register a DoHome ACCOUNT at DoHome App. Since this section has many navigation applications. So, please click this link to download the PDF user manual.
 
 ## Q & A
-Q: What is the WiFi name for this bulb? and its password?
-A: The SSID is “DoHome_xxxx”, where, xxxx is denoted the ID for this device, and the default password is 12345678.
-Q: When add the device, if pop a message says whether accept APP to get the location, how to handle it? 
-A：This is very important. Must click "accept or Yes".
-Q: At step 3.2, if the progress bar is 0% and then don't move, how to do it?
-A: there is two ways: 
-1) Open the phone WiFi setting, select "forget/don't save" the WiFi signal "DoHome_xxxx" for this device, and then go on the WiFi configuration by the above;
-2) Manually connect the WiFi signal "DoHome_xxxx", and press the phone return key to back "DoHome" interface.
-Q: If I want to use the voice function, What are the issues to be aware of? 
-A：1） please make sure that the device have already open the remote function, and bind the DoHome account; 2） Any problem, please click the menu logo   to get the help for the other applications.
-Q: How to restore the system?
-A: on/off device for 5 times with each 2s to restore the factory setting. Note, if the time is too long for each time, then would re-compute the number of times.
-Q: Why should the device name be short? 
-A: Convenient for the voice control, for example, DoHome.
+* Q: What is the WiFi name for this bulb? and its password?
+* A: The SSID is “DoHome_xxxx”, where, xxxx is denoted the ID for this device, and the default password is 12345678.
+* Q: When add the device, if pop a message says whether accept APP to get the location, how to handle it? 
+* A：This is very important. Must click "accept or Yes".
+* Q: At step 3.2, if the progress bar is 0% and then don't move, how to do it?
+* A: there is two ways: 
+* 1) Open the phone WiFi setting, select "forget/don't save" the WiFi signal "DoHome_xxxx" for this device, and then go on the WiFi configuration by the above;
+* 2) Manually connect the WiFi signal "DoHome_xxxx", and press the phone return key to back "DoHome" interface.
+* Q: If I want to use the voice function, What are the issues to be aware of? 
+* A：1） please make sure that the device have already open the remote function, and bind the DoHome account; 2） Any problem, please click the menu logo   to get the help for the other applications.
+* Q: How to restore the system?
+* A: on/off device for 5 times with each 2s to restore the factory setting. Note, if the time is too long for each time, then would re-compute the number of times.
+* Q: Why should the device name be short? 
+* A: Convenient for the voice control, for example, DoHome.
 
 
 
