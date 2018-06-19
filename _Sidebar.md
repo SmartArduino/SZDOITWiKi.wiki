@@ -32,8 +32,8 @@
 * [[MAC Scanner|WiFi Prober---MAC Scanner]] 
 
 ## IoT Solutions
-* [[Massa chair]]
-* [[Massa chair]]   
+* [[Smart Bulb]]
+* [[Smart Plug]]   
 
 ## Robot Tank Car Chassis
 * [[Preface|Robot car-Preface]]
