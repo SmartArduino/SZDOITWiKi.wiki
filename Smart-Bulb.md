@@ -64,7 +64,7 @@ Note:： Under this local control mode, some control functions for the bulb woul
 
 #### Remote control by internet
 
-Before you use this remote control function, you must register a DoHome ACCOUNT at DoHome App. Since this section has many navigation applications. So, please click this link to download the PDF user manual.
+Before you use this remote control function, you must register a DoHome ACCOUNT at DoHome App. Since this section has many navigation applications. So, please [click this link to download the PDF user manual](https://github.com/SmartArduino/ESPboard/blob/master/DoHomeEN.pdf).
 
 ## Q & A
 * Q: What is the WiFi name for this bulb? and its password?
