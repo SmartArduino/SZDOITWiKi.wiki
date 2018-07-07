@@ -20,9 +20,10 @@
       2. Source Code: http://en.doit.am/Doit_Car_en_1217.zip
       3. Google Play Market: https://play.google.com/store/apps/details?id=com.doit.carset
       4. [iOS](https://itunes.apple.com/us/app/doit-car/id1072418610?l=zh&ls=1&mt=8);
-  * video car app: 
+  * WiFi video car app: 
       1. https://github.com/SmartArduino/ESPboard/blob/master/MyWifiCar_en.apk
       2. source code: https://github.com/SmartArduino/ESPboard/blob/master/Android_Source.zip
+      3. search "doitvideocar" at app store.
 
 
 * DoHome apps
