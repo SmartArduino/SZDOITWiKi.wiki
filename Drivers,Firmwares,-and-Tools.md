@@ -25,5 +25,6 @@
       2. source code: https://github.com/SmartArduino/ESPboard/blob/master/Android_Source.zip
       3. search "doitvideocar" at app store.
 
-
+  * DIY wifi/bluetooth/ir/tracking car app:
+     [download](https://github.com/SmartArduino/ESPboard/blob/master/BTcar.apk)
 * DoHome apps
