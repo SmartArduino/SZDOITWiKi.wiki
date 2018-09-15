@@ -34,5 +34,9 @@ Alications: [robot tank car](https://www.aliexpress.com/store/product/TS100-Wifi
 
 ## Note
 
-Prohibit inversion for the power positive and negative, or will built out the boar.Same as the WiFi module, Bluetooth, and PS2.
+* Prohibit inversion for the power positive and negative, or will built out the boar.Same as the WiFi module, Bluetooth, and PS2.
+* When using PS2, please put put the "PS2X_lib" to the libraries of Arduino.
 
+## Documents download
+* Document: [download](https://github.com/SmartArduino/DoitCar/blob/master/2-4chMotorDriver.pdf)
+* source code included wifi, bluetooth, and ps2: [down](https://github.com/SmartArduino/DoitCar/blob/master/sourcecodefor2motors.zip)
