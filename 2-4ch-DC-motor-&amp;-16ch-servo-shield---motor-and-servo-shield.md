@@ -5,6 +5,10 @@ When using this 2/4ch motor driver, which can control 2 pcs or 4 pcs DC motors a
 Order: [2/4ch motor & 16 servo shield](https://www.aliexpress.com/store/product/Bluetooth-WiFi-Handle-Robot-Car-Arm-Controller-Kit-for-Arduino-with-UNO-R3-Motor-Driver-Board/1912455_32919521036.html?spm=2114.search0104.3.1.1078e0e1hl4l6P&ws_ab_test=searchweb0_0,searchweb201602_2_10065_10068_5017315_10546_10059_10548_10696_100031_10084_10083_10103_451_10618_5017515_452_10307_5017415_5017215,searchweb201603_1,ppcSwitch_5&algo_expid=2ed9ad91-750b-4c4e-a2ad-8b3727e8ad6c-0&algo_pvid=2ed9ad91-750b-4c4e-a2ad-8b3727e8ad6c&priceBeautifyAB=0)
 
 Alications: [robot tank car](https://www.aliexpress.com/store/product/TS100-Wifi-Handle-Bluetooth-RC-Control-Robot-Tank-Chassis-Car-Kit-for-Arduino-with-UNO-R3/1912455_32921712676.html?spm=2114.12010108.0.0.41e52becHkuZXO)
+
+## Documents download
+* Document: [download](https://github.com/SmartArduino/DoitCar/blob/master/2-4chMotorDriver.pdf)
+* source code included wifi, bluetooth, and ps2: [download](https://github.com/SmartArduino/DoitCar/blob/master/sourcecodefor2motors.zip)
 ## Features
 * Control 2pcs or 4pcs DC motors, and 16pcs servo at the same time;
 * Fully compatible with Arduino board;
@@ -37,6 +41,4 @@ Alications: [robot tank car](https://www.aliexpress.com/store/product/TS100-Wifi
 * Prohibit inversion for the power positive and negative, or will built out the boar.Same as the WiFi module, Bluetooth, and PS2.
 * When using PS2, please put put the "PS2X_lib" to the libraries of Arduino.
 
-## Documents download
-* Document: [download](https://github.com/SmartArduino/DoitCar/blob/master/2-4chMotorDriver.pdf)
-* source code included wifi, bluetooth, and ps2: [down](https://github.com/SmartArduino/DoitCar/blob/master/sourcecodefor2motors.zip)
+
