@@ -2,7 +2,7 @@
 When using this 2/4ch motor driver, which can control 2 pcs or 4 pcs DC motors at the same time, and then is also able to control 16 pcs servo. So, it is the best choice to DIY a smart robot car with robotic arm. And now, this board is already at our shop www.vvdoit.com. 
 ![https://ae01.alicdn.com/kf/HTB1dXUoKbSYBuNjSspiq6xNzpXaH.jpg](https://ae01.alicdn.com/kf/HTB1dXUoKbSYBuNjSspiq6xNzpXaH.jpg)
 
-Order: [2/4ch motor & 16 servo shield](https://www.aliexpress.com/store/product/Bluetooth-WiFi-Handle-Robot-Car-Arm-Controller-Kit-for-Arduino-with-UNO-R3-Motor-Driver-Board/1912455_32919521036.html?spm=2114.search0104.3.1.1078e0e1hl4l6P&ws_ab_test=searchweb0_0,searchweb201602_2_10065_10068_5017315_10546_10059_10548_10696_100031_10084_10083_10103_451_10618_5017515_452_10307_5017415_5017215,searchweb201603_1,ppcSwitch_5&algo_expid=2ed9ad91-750b-4c4e-a2ad-8b3727e8ad6c-0&algo_pvid=2ed9ad91-750b-4c4e-a2ad-8b3727e8ad6c&priceBeautifyAB=0)
+Order: [2/4ch motor & 16 servo shield](https://www.aliexpress.com/store/product/Bluetooth-WiFi-Handle-Robot-Car-Arm-Controller-Kit-for-Arduino-with-UNO-R3-Motor-Driver-Board/1912455_32919521036.html?spm=2114.search0104.3.1.1078e0e1hl4l6P&ws_ab_test=searchweb0_0,searchweb201602_2_10065_10068_5017315_10546_10059_10548_10696_100031_10084_10083_10103_451_10618_5017515_452_10307_5017415_5017215,searchweb201603_1,ppcSwitch_5&algo_expid=2ed9ad91-750b-4c4e-a2ad-8b3727e8ad6c-0&algo_pvid=2ed9ad91-750b-4c4e-a2ad-8b3727e8ad6c&priceBeautifyAB=0), [our shop](www.vvdoit.com)
 
 Alications: [robot tank car](https://www.aliexpress.com/store/product/TS100-Wifi-Handle-Bluetooth-RC-Control-Robot-Tank-Chassis-Car-Kit-for-Arduino-with-UNO-R3/1912455_32921712676.html?spm=2114.12010108.0.0.41e52becHkuZXO)
 
