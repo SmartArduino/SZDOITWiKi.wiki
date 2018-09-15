@@ -24,6 +24,7 @@
 * [[ESP32|ESP8266---ESP32]]
 * [[DT-06(TTLtoWiFi)|ESP8266---TTLtoWiFi]]
 * [[ESPDuino-32|ESP8266---ESPduino-32]]
+* [[2/4ch DC motor & 16ch servo shield---motor and servo shield]]
 
 ## WiFi Prober
 * [[Preface|Prober-Preface]]
