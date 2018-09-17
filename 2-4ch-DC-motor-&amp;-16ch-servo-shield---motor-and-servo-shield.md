@@ -6,9 +6,12 @@ Order: [2/4ch motor & 16 servo shield](https://www.aliexpress.com/store/product/
 
 Alications: [robot tank car](https://www.aliexpress.com/store/product/TS100-Wifi-Handle-Bluetooth-RC-Control-Robot-Tank-Chassis-Car-Kit-for-Arduino-with-UNO-R3/1912455_32921712676.html?spm=2114.12010108.0.0.41e52becHkuZXO)
 
-## Documents download
+## Documents and Source code Download
 * Document: [download](https://github.com/SmartArduino/DoitCar/blob/master/2-4chMotorDriver.pdf)
-* source code included wifi, bluetooth, and ps2: [download](https://github.com/SmartArduino/DoitCar/blob/master/sourcecodefor2motors.zip)
+* source code included wifi, bluetooth, and ps2: 
+  ** 2 motors: [download](https://github.com/SmartArduino/DoitCar/blob/master/sourcecodefor2motors.zip)
+  ** 3 motors: [download](https://github.com/SmartArduino/DoitCar/blob/master/3motors.zip)
+  ** 4 motors: [download](https://github.com/SmartArduino/DoitCar/blob/master/4motors.zip)
 * App: [download](https://github.com/SmartArduino/DoitCar/blob/master/BTcar.apk)
 ## Features
 * Control 2pcs or 4pcs DC motors, and 16pcs servo at the same time;
