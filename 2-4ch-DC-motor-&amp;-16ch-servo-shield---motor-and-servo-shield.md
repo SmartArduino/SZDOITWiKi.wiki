@@ -9,9 +9,9 @@ Alications: [robot tank car](https://www.aliexpress.com/store/product/TS100-Wifi
 ## Documents and Source code Download
 * Document: [download](https://github.com/SmartArduino/DoitCar/blob/master/2-4chMotorDriver.pdf)
 * source code included wifi, bluetooth, and ps2: 
-  ** 2 motors: [download](https://github.com/SmartArduino/DoitCar/blob/master/sourcecodefor2motors.zip)
-  ** 3 motors: [download](https://github.com/SmartArduino/DoitCar/blob/master/3motors.zip)
-  ** 4 motors: [download](https://github.com/SmartArduino/DoitCar/blob/master/4motors.zip)
+  * 2 motors: [download](https://github.com/SmartArduino/DoitCar/blob/master/sourcecodefor2motors.zip)
+  * 3 motors: [download](https://github.com/SmartArduino/DoitCar/blob/master/3motors.zip)
+  * 4 motors: [download](https://github.com/SmartArduino/DoitCar/blob/master/4motors.zip)
 * App: [download](https://github.com/SmartArduino/DoitCar/blob/master/BTcar.apk)
 ## Features
 * Control 2pcs or 4pcs DC motors, and 16pcs servo at the same time;
