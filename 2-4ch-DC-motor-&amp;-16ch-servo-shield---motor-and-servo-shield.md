@@ -33,12 +33,12 @@ Alications: [robot tank car](https://www.aliexpress.com/store/product/TS100-Wifi
 * 4 DC motor driver, and the single max current is 1.2A(mean)/3.2A(peak);
 * 16ch servo, and the jumper to change the servo and motor working voltage:
 * Input power：
-     ** Motor power（VM）：4.5V～36V,can work separately;
-     ** Servo power（VIN）：5～18V, can work separately;
+     * Motor power（VM）：4.5V～36V,can work separately;
+     * Servo power（VIN）：5～18V, can work separately;
 * Work separately
-    ** Cut off VM and VIN,(separately control motor, 6-36v);
-    ** Cut off VS and VIN, (separately control servo, 6-18v);
-    ** Short VM and VIN, short VS and 5V, to control motor（6～18V） and servos (5V).
+    * Cut off VM and VIN,(separately control motor, 6-36v);
+    * Cut off VS and VIN, (separately control servo, 6-18v);
+    * Short VM and VIN, short VS and 5V, to control motor（6～18V） and servos (5V).
 
 ## Note
 
