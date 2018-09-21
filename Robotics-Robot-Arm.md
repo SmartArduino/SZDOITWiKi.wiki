@@ -1,6 +1,8 @@
 ### Introduction
 Our company is already developed many types robot arm with the followings.
 
+![https://ae01.alicdn.com/kf/HTB1oLKoiAOWBuNjSsppq6xPgpXaM.jpg](https://ae01.alicdn.com/kf/HTB1oLKoiAOWBuNjSsppq6xPgpXaM.jpg)
+
 ### Robot Arm
 many robot arm can be chosen.
 
