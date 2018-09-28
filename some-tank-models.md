@@ -6,3 +6,4 @@
 * [[T101 tank chassis]]
 * [[T900/T800 tank chassis]]
 * [[Tp101]]
+* [[mini TP101]]
