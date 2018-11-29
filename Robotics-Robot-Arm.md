@@ -1,5 +1,5 @@
 ### Introduction
-Our company is already developed many types robot arm with the followings.
+Our company is already developed many types robot arm with the followings. This small robot arm can be used for research, and function realizations.
 
 ![https://ae01.alicdn.com/kf/HTB1oLKoiAOWBuNjSsppq6xPgpXaM.jpg](https://ae01.alicdn.com/kf/HTB1oLKoiAOWBuNjSsppq6xPgpXaM.jpg)
 
