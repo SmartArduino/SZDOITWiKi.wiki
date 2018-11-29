@@ -50,5 +50,6 @@
 * [[Preface|Robotics-Preface]]
 * [[Humanoid|Robotics-Humanoid]]
 * [[Gripper/Claw|Robotics-Gripper/Claw]]
-* [[Robot Arm|Robotics-Robot Arm]]    
+* [[Robot Arm|Robotics-Robot Arm]]
+* [[3dof Robot Arm|Robotics-3dofRobotArm]]     
 * Visual Programming blocks
