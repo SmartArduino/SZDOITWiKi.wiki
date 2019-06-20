@@ -19,7 +19,7 @@ More details, please read the **right column** for the required documents.
 
 ### Where to buy
 
-[test](https://github.com/SmartArduino/doctest/blob/master/image/DataFrame.png)
+![](https://github.com/SmartArduino/doctest/blob/master/image/DataFrame.png)
 
 Online shops: 
 * [DOIT shop](http://www.vvdoit.com/)
