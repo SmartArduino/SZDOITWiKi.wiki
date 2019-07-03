@@ -1,1 +1,12 @@
+## Introduction
+After more than three years, we have already become one of the biggest ESP8266 wifi module manufacturers and IoT solutions in China. Now, In our company, there are many types of ESP modules, like ESP-M1, ESP-M2, ESP-F, and so on. Also, we have a complete solutions (or brand named DoHome) for the smart bulb and smart switch. Certainly, we also have many other IoT solutions, such as smart fish-tank, smart key, smart prober, smart printer, etc. Till now, we provide many product services, like:
+* Customized wifi module, e.g., built-in the firmware, print the company logo on module;
+* Develop the firmware for the projects;
+* Provide the PCBA service for the projects;
+* Provide the complete products;
+* Develop the program for the projects;
+* ....
+
+## WiFi Modules  
+
 DOIT company is already developed many types modules based on ESP8266 and ESP8285, such as [ESP-F](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F), [ESP-S](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-S), [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1), [ESP-M2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M2), [ESP32](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP32---ESP32).
