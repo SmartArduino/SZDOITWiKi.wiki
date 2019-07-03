@@ -31,6 +31,8 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 
 ## Smart Products
 
+* [DMP-L1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---DMP-L1), is special for smart bulb with DoHome firmware.
+
 ## Online shop 
 
 * [esp8266module.com](http://www.esp8266module.com/)   
