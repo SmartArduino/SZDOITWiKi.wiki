@@ -9,4 +9,9 @@ After more than three years, we have already become one of the biggest ESP8266 w
 
 ## WiFi Modules  
 
-DOIT company is already developed many types modules based on ESP8266 and ESP8285, such as [ESP-F](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F), [ESP-S](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-S), [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1), [ESP-M2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M2), [ESP32](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP32---ESP32).
+DOIT company is already developed many types modules based on ESP8266 and ESP8285, such as 
+* [ESP-F](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F) 
+* [ESP-S](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-S) 
+* [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1) 
+* [ESP-M2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M2)
+* [ESP32](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP32---ESP32)
