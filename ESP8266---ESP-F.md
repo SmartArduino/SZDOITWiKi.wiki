@@ -11,6 +11,6 @@ The ESP-F module supports the standard IEEE802.11 b/g/n/e/i protocol and the com
 
 ### Online shop 
 
-* [vvdoit.com](http://vvdoit.com/new-arrival-esp-f-compatible-with-esp-12f-esp8266-remote-serial-port-wifi-module-iot-fcc-rohs-ce-authenticity-p835197.html)
+* [esp8266module.com](http://www.esp8266module.com/)
 * [Aliexpress](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20170328030405&SearchText=ESP-F), 
 * [SmartArduino](http://www.smartarduino.com/view.php?id=95106) and banggood.
