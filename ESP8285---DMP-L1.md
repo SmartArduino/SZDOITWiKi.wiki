@@ -35,4 +35,12 @@ The core processor of  DMP-L1 module adopts industrial chip ESP8285. The chip in
 * Ceiling lamp
 * Spotlight
 * Other commercial and scene light
+
 ![](https://img.alicdn.com/imgextra/i2/116050204/O1CN01fSZYTT1DNTIu2w4GP_!!116050204.png)
+
+## DataSheet
+[download]()
+
+## Online shop 
+
+* [esp8266module.com](http://www.esp8266module.com/)
