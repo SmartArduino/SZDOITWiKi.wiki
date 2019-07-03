@@ -6,9 +6,10 @@
 
 ## WiFi Module
 * [[Preface|module-Preface]]
-* [[ESP-F|ESP8266---ESP-F]]  
+* [[ESP-F|ESP8266---ESP-F]]
+* [[ESP-E|ESP8266---ESP-E]]  
 * [[ESP-S|ESP8266---ESP-S]]
-* [[ESP-E|ESP8266---ESP-E]] 
+* [[DMP-L1|ESP8285---DMP-L1]] 
 * [[ESP-M1|ESP8285---ESP-M1]]
 * [[ESP-M2|ESP8285---ESP-M2]]
 * [[ESP-1|ESP8285---ESP-1]]
