@@ -11,16 +11,14 @@ After more than three years, we have already become one of the biggest ESP8266 w
 
 DOIT company is already developed many types modules based on ESP8266 and ESP8285, such as
 
-#### ESP8266 Series Modules
-The chip is ESP8266 without flash.
+#### ESP8266 Series Modules--The chip is ESP8266 without flash.
+
 * [ESP-F](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F) 
 * [ESP-S](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-S) 
 * [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1) 
 * [ESP-M2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M2)
 * [ESP32](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP32---ESP32)
 
-#### ESP8285 Series Modules
-The chip is ESP8285 with 1M fash.
+#### ESP8285 Series Modules--The chip is ESP8285 with 1M fash.
 
-#### ESP32 Series Modules
-The chip is doubl-core with wifi and bluetooth.
+#### ESP32 Series Modules--The chip is doubl-core with wifi and bluetooth.
