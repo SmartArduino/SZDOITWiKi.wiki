@@ -30,4 +30,7 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 * [ESP32](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP32---ESP32)
 
 ## Smart Products
-   
+
+## Online shop 
+
+* [esp8266module.com](http://www.esp8266module.com/)   
