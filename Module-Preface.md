@@ -25,6 +25,9 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 * [ESP-M2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M2)
 
 
+#### Double Frequency (2.4G and 5G wifi)
+* [DT-W5G1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---DT-W5G1)
+
 #### ESP32 Series Modules--The chip is doubl-core with wifi and bluetooth.
 
 * [ESP32](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP32---ESP32)
