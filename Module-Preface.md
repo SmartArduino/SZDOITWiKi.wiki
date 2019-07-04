@@ -20,7 +20,7 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 * Double Frequency (2.4G and 5G).
 
 #### ESP8266 Series Modules--The chip is ESP8266 without flash.
-
+* CE/FCC/RoHS: [Download](https://github.com/SmartArduino/ESPboard/blob/master/ESPF%20CERTIFICATIONS.rar).
 * [ESP-F](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F) 
 * [ESP-F1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F1)
 * [ESP-F2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F2)
