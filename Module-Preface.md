@@ -47,6 +47,9 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 * [DMP-L1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---DMP-L1), is special for smart bulb with DoHome firmware.
 * [DMP-P1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---DMP-P1), is for the smart switch with DoHome.
 
+## Download Centre
+* [All the DataSheets for WIFI modules](https://github.com/SmartArduino/ESPwifi/blob/master/ESP8266WiFiModuleDataSheeten.rar)
+
 ## Online shop 
 
 * [esp8266module.com](http://www.esp8266module.com/) 
