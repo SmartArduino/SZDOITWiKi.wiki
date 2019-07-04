@@ -48,12 +48,12 @@ We also get the CE/FCC/RoHS certifications, please clike it: [click me](https://
 #### ESP32 Series Modules--The chip is doubl-core with wifi and bluetooth.
 
 * [ESP32](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP32---ESP32)
-* [ESP32U]()
+* [ESP32U](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP32---ESP32U)
 ## Smart Products
 
 * [DMP-L1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---DMP-L1), is special for smart bulb with DoHome firmware.
 * [DMP-P1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---DMP-P1), is for the smart switch with DoHome.
-
+* [Smart Bulb](https://github.com/SmartArduino/SZDOITWiKi/wiki/Smart-Bulb)
 ## Download Centre
 * [All the DataSheets for WIFI modules](https://github.com/SmartArduino/ESPwifi/blob/master/ESP8266WiFiModuleDataSheeten.rar)
 
