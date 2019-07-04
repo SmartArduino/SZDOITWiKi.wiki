@@ -23,6 +23,7 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 * [ESP-S](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-S) 
 * [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1) 
 * [ESP-M2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M2)
+* [ESP-M3](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M3)
 
 
 #### Double Frequency (2.4G and 5G wifi)
