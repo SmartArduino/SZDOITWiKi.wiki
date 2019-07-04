@@ -13,5 +13,31 @@ price.
 
 ![](https://img.alicdn.com/imgextra/i1/2513449924/O1CN01fSrSVu2NBF5KsST15_!!2513449924.jpg)
 
+## Features
+* SOC characteristics
+* Built-in Tensilica L106 ultra-low power consumption 32-bit cpu,  the main frequency can be  80MHz and 160MHz,  also support RTOS;
+* Built-in TCP/IP protocol stack;
+* Built-in 1 channel 10-bit high precision ADC;
+* The outside interfaces have HSPI, UART, I2C, I2S, IR Remote Control, PWM, GPIO;
+* The deep-sleep current is about 10uA, and the cut-off current is smaller than 5uA;
+* Can be wake-up within 2 ms, and connect to transmit data package;
+* the consume power is smaller than 1.0mW (DTIM3) when at standby status;
+* built-in 1M byte for SPI Flash.
+* Wi-Fi characteristics
+* Support 802.11 b/g/n/e/i
+* Support three modes: Station, SoftAP, and SoftAP+STA;
+* Support Wi-Fi Direct(P2P);
+* Support hardware acceleration for CCMP (CBC-MAC, computation mode), TKIP (MIC, RC4), WAPI(SMS4), WEP(RC4), CRC;
+* P2P find, P2P GO mode/GC mode and P2P power management;
+* WPA/PA2 PSK and WPS;
+* Support 802.11 i  security: pre-certification and TSN;
+* Support 802.11n (2.4 GHz);
+* 802.1h/RFC1042 frame encapsulation;
+* Support seamless roam; 
+* Support AT remote updation and cloud OTA updation;
+* Support SmartConfig function for Android and iOS device SmartConfig.
+
+
+
 ## Download
 * [user manual](https://github.com/SmartArduino/ESPwifi/blob/master/DOIT_ESP-S(V1_4)_doc.pdf)
