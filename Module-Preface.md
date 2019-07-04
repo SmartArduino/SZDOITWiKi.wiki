@@ -7,6 +7,10 @@ After more than three years, we have already become one of the biggest ESP8266 w
 * Develop the program for the projects;
 * ....
 
+## Start to Play ESP8266
+Before to start ESP8266, Please read this document.
+* [Start to play ESP8266]()
+
 ## WiFi Modules  
 
 DOIT company is already developed many types modules based on ESP8266 and ESP8285, such as
@@ -16,7 +20,11 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 * [ESP-F](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F) 
 * [ESP-F1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F1)
 * [ESP-F2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F2)
-
+* [ESP-01]()
+* [ESP-01s]()
+* [ESP-07]()
+* [ESP-12E]()
+* [ESP-12F]()
 
 #### ESP8285 Series Modules--The chip is ESP8285 with 1M fash.
 
@@ -33,7 +41,7 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 #### ESP32 Series Modules--The chip is doubl-core with wifi and bluetooth.
 
 * [ESP32](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP32---ESP32)
-
+* [ESP32U]()
 ## Smart Products
 
 * [DMP-L1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---DMP-L1), is special for smart bulb with DoHome firmware.
