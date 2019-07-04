@@ -8,6 +8,7 @@
 * [[Preface|module-Preface]]
 * [[ESP-F|ESP8266---ESP-F]]
 * [[ESP-F1|ESP8266---ESP-F1]]
+* [[ESP-F1|ESP8266---ESP-F2]]
 * [[ESP-E|ESP8266---ESP-E]]  
 * [[ESP-S|ESP8266---ESP-S]]
 * [[DT-W5G1|ESP8266---DT-W5G1]]
