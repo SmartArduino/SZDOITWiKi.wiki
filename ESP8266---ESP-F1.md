@@ -29,7 +29,7 @@ The ESP-F1 module supports the standard IEEE802.11 b/g/n/e/i protocol and the co
 
 ![](https://img.alicdn.com/imgextra/i4/2513449924/O1CN01CGacEu2NBF5oZzmrE_!!2513449924.png)
 
-Peripheral for Module
+## Peripheral for Module
 * 2*UART;
 * 1*En;
 * 1*ADC
