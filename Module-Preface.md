@@ -32,6 +32,9 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 
 #### ESP8285 Series Modules--The chip is ESP8285 with 1M fash.
 
+* CE/FCC/RoHS
+We also get the CE/FCC/RoHS certifications, please clike it: [click me](https://github.com/SmartArduino/ESPboard/blob/master/ESPM%20CERTIFICATIONS.rar).
+
 * [ESP-S](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-S) 
 * [ESP-M1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M1) 
 * [ESP-M2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---ESP-M2)
