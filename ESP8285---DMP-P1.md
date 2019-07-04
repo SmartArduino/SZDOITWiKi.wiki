@@ -36,3 +36,9 @@ The core processor of DMP-P1 module adopts industrial chip ESP8285. The chip int
 * Smart Switch
 * Wall Switch
 * Other Smart Switches
+
+## Download
+* [DataSheet](https://github.com/SmartArduino/ESPwifi/blob/master/DOIT_DMP-P1(V1_0)_doc.pdf)
+
+## How to buy
+* [www.esp8266module.com](http://esp8266module.com)
