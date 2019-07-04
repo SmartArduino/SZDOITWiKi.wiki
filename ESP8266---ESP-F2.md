@@ -53,4 +53,4 @@ The ESP-F2 module supports the standard IEEE802.11 b/g/n/e/i protocol and the co
 * Mesh networks;
 
 ## Download
-* [user manual]()
+* [user manual](https://github.com/SmartArduino/ESPwifi/blob/master/DOIT_ESP-F2(V1_1)_doc.pdf)
