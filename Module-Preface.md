@@ -9,7 +9,7 @@ After more than three years, we have already become one of the biggest ESP8266 w
 
 ## Start to Play ESP8266
 Before to start ESP8266, Please read this document.
-* [Start to play ESP8266]()
+* [Start to play ESP8266](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---Start-to-Play-ESP8266)
 
 ## WiFi Modules  
 
