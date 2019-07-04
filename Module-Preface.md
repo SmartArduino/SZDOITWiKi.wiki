@@ -54,6 +54,9 @@ We also get the CE/FCC/RoHS certifications, please clike it: [click me](https://
 * [DMP-L1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---DMP-L1), is special for smart bulb with DoHome firmware.
 * [DMP-P1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8285---DMP-P1), is for the smart switch with DoHome.
 * [Smart Bulb](https://github.com/SmartArduino/SZDOITWiKi/wiki/Smart-Bulb)
+* [DT-06](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---TTLtoWiFi), is compatible with HC-06 Bluetooth module.
+
+
 ## Download Centre
 * [All the DataSheets for WIFI modules](https://github.com/SmartArduino/ESPwifi/blob/master/ESP8266WiFiModuleDataSheeten.rar)
 
