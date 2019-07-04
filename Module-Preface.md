@@ -26,8 +26,8 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 * [ESP-F2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F2)
 * [ESP-01](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-01)
 * [ESP-01s](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-01s)
-* [ESP-07]()
-* [ESP-12E]()
+* [ESP-07](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-07)
+* [ESP-12E](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-12E)
 * [ESP-12F]()
 
 #### ESP8285 Series Modules--The chip is ESP8285 with 1M fash.
