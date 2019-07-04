@@ -13,7 +13,11 @@ Before to start ESP8266, Please read this document.
 
 ## WiFi Modules  
 
-DOIT company is already developed many types modules based on ESP8266 and ESP8285, such as
+DOIT company is already developed many types modules based on ESP8266 and ESP8285, which are shown in the following:
+* ESP8266 series modules;
+* ESP8285 series modules;
+* ESP32 modules;
+* Double Frequency (2.4G and 5G).
 
 #### ESP8266 Series Modules--The chip is ESP8266 without flash.
 
