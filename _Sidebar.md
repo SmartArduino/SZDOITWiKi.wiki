@@ -26,6 +26,7 @@
 * [[ESP-M4|ESP8285---ESP-M4]]
 * [[ESP-1|ESP8285---ESP-1]]
 * [[ESP32|ESP32---ESP32]]
+* [[ESP32U|ESP32---ESP32U]]
   
 ## Development Board
 * [[Preface|board-Preface]]
