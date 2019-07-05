@@ -21,6 +21,7 @@ DOIT company is already developed many types modules based on ESP8266 and ESP828
 
 #### ESP8266 Series Modules--The chip is ESP8266 without flash.
 * CE/FCC/RoHS: [Download](https://github.com/SmartArduino/ESPboard/blob/master/ESPF%20CERTIFICATIONS.rar).
+* Antenna Test Report: [download](https://github.com/SmartArduino/ESPwifi/blob/master/%E5%A4%A9%E7%BA%BF%E8%B0%83%E8%AF%95%E6%8A%A5%E5%91%8A2018-06.27.pdf)
 * [ESP-F](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F) 
 * [ESP-F1](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F1)
 * [ESP-F2](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP-F2)
