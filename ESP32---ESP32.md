@@ -6,7 +6,7 @@ Users can send feedback on modules, chips, APIs and firmware to yichone@doit.am.
 ![](https://img.alicdn.com/imgextra/i1/2513449924/O1CN01dHfE7L2NBF4tnw0dA_!!2513449924.jpg)
 
 ## Download 
-* [user manual](https://github.com/SmartArduino/ESP/blob/master/esp32_datasheet_en.pdf).
+* [user manual](https://github.com/SmartArduino/ESPwifi/blob/master/esp_wroom_32_datasheet_en.pdf).
 
 Now this module can be purchased from [SmartArduino](https://github.com/SmartArduino/ESPwifi/blob/master/esp_wroom_32_datasheet_en.pdf).
 If you want to know the [ESP32 boar](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP32), please move to [this link](https://github.com/SmartArduino/SZDOITWiKi/wiki/ESP8266---ESP32).
