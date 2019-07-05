@@ -5,6 +5,7 @@ This smart bulb is developed by WiFi, which can be controlled by internet, voice
 ## User Manual
 * video: [watch](https://youtu.be/iF_sg2o_ino)
 * pdf:   [download](https://github.com/SmartArduino/ESPboard/blob/master/DoHomeEN.pdf)
+* schematics: [downlaod](https://github.com/SmartArduino/ESPwifi/blob/master/%E7%90%83%E6%B3%A1%E7%81%AF%E7%94%B5%E8%B7%AF.pdf)
 ## How to buy: 
 * [AliExpress shop](https://www.aliexpress.com/store/product/Smart-Wi-Fi-LED-Light-Bulb-with-7W-Soft-White-Dimmable-Light-for-Echo-Alexa-Google/1912455_32885160972.html?spm=2114.12010615.0.0.7d493518gpRYaR)
 * [Amazon Shop](https://www.amazon.co.uk/dp/B07DPMF6PL)
