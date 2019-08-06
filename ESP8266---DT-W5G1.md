@@ -51,3 +51,5 @@ The core processor of DT-W5G1 module adopts ultra-low power processor and 2G-5G 
 
 ## Download
 * [user manual](https://github.com/SmartArduino/ESPwifi/blob/master/DOIT_DT-W5G1(V1_1)_doc.pdf)
+* [user manual2](https://github.com/SmartArduino/ESPwifi/blob/master/LocalLinuxSetup.rar)
+* [user manual3](https://github.com/SmartArduino/ESPwifi/blob/master/ManualforDTW5G1.rar)
