@@ -36,6 +36,7 @@ After the **Coarse debugging**, in order to let the robot finish some operations
 ![https://raw.githubusercontent.com/Nicholas3388/ViVi-Robot/master/images/vivi4.jpg](https://raw.githubusercontent.com/Nicholas3388/ViVi-Robot/master/images/vivi4.jpg)
 
 ### Some downloads
+* Installation, Usage, and Debug Manual for vivi robot: [download](https://github.com/SmartArduino/DoitCar/blob/master/viviInstallUsageDebug.rar) 
 * user manual for vivi robot control board: [pdf](https://github.com/SmartArduino/ESPboard/blob/master/vivicontrolboard.pdf)
 * Manuals for Assemblling and Debugging: [Click to download](https://github.com/SmartArduino/ESPboard/blob/master/ManualforViViDebug.pdf)
 
