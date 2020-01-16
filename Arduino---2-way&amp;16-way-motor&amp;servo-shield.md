@@ -12,10 +12,9 @@ http://www.doit.am; www.smartarduino.com, www.vvdoit.com
 ### Specifications
 * POWER:
 * Power for motor(VM): 4.5V～36V, can power separately;
-* Power for servo(VIN): 5～18V, can power separately;
+* Power for servo(VS): 5～18V, can power separately;
 * How to use power connection: very important!
   * If short VM and VIN, only can control the motor with 6-18V;
-  * If short VS and VIN, only can control the servo with 6-18V;
   * If short VM and VIN, and short VS and 5V, then CAN control the 2-way motor (with 6-18V) and 16-way 5V servo at the same time.
 
 * Working Current Io：≤1.2A;
