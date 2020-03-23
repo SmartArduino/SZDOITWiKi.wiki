@@ -67,5 +67,5 @@ We also get the CE/FCC/RoHS certifications, please clike it: [click me](https://
 ## Contact us
 * Emails: yichone@doit.am, yichoneyi@163.com
 * skype: yichone
-* wechat: 0086-18676662425
+* wechat: itchenve
 * WhatsApp: 0086-18676662425  
