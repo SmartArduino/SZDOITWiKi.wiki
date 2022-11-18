@@ -1,3 +1,3 @@
-## ESP32-C32
+## ESP32-C2
 
-[User manual](https://github.com/SmartArduino/ESPwifi/blob/master/ESP32C2%20development%20guide.zip)
+[User manual for ESP32-C2](https://github.com/SmartArduino/ESPwifi/blob/master/ESP32C2%20development%20guide.zip)
