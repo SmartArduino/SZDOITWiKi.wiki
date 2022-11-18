@@ -27,6 +27,7 @@
 * [[ESP-1|ESP8285---ESP-1]]
 * [[ESP32|ESP32---ESP32]]
 * [[ESP32U|ESP32---ESP32U]]
+* [[ESP32U|ESP32---ESP32-C2]]
 * [[NRF24l01|NRF24l01---NRF24l01]]
   
 ## Development Board
